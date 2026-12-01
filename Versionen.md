@@ -1,5 +1,8 @@
 # Versionen
 
+## 0.9.24 (Build 50) - 01.12.2026
+- Teilen-Menü: neuer Eintrag "iPhone (LocalSend)" mit DaumBridge-Symbol - schickt das Training direkt per LocalSend, ohne gewähltes Ziel erst die Geräteauswahl
+
 ## 0.9.23 (Build 49) - 27.11.2026
 - LocalSend-Eintrag immer sichtbar: ohne gewähltes Ziel steht dort "An iPhone senden - Ziel wählen" und öffnet direkt die Geräteauswahl (in der Zusammenfassung und unter Trainings)
 - Diagramm-Skalen ignorieren Stillstand (0 W / 0 U/min) und die äußersten 2 % der Werte, damit Anfahren und Ausrollen die Skala nicht verzerren

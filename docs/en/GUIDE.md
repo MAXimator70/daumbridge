@@ -2,7 +2,7 @@
 
 🇩🇪 **[Deutsche Version](../ANLEITUNG.md)** · [← Back to overview](../../README.en.md)
 
-Version 0.9.23. The app itself is in German; German labels are shown in *italics* or **bold** with a translation where helpful.
+Version 0.9.24. The app itself is in German; German labels are shown in *italics* or **bold** with a translation where helpful.
 
 **Contents:** [1. Install](#1-install) · [2. Pair the Daum adapter](#2-pair-the-daum-adapter-once) · [3. Home screen](#3-home-screen) · [4. Riding](#4-riding) · [5. Landscape](#5-landscape) · [6. Saved rides](#6-saved-rides) · [7. Sharing rides](#7-sharing-rides) · [8. Connect your training app](#8-connect-your-training-app) · [9. Heart rate strap](#9-heart-rate-strap-optional) · [10. Rider profiles](#10-rider-profiles) · [11. Heart rate zones](#11-heart-rate-zones-and-zone-colours) · [12. Smart, ERG and SIM](#12-smart-erg-and-sim) · [13. Settings overview](#13-settings-overview)
 
@@ -123,7 +123,7 @@ Enter an address under **Settings → Per E-Mail → E-Mail-Adresse**. The summa
 
 ### Share
 
-**Training teilen (FIT) …** or **Teilen …** opens the Android share menu – any app that accepts files (Telegram, Google Drive, Dropbox, Synology Drive, MaxUp …).
+**Training teilen (FIT) …** or **Teilen …** opens the Android share menu – any app that accepts files (Telegram, Google Drive, Dropbox, Synology Drive, MaxUp …). It also contains the entry **“iPhone (LocalSend)”** (or your target's name once chosen) with the DaumBridge icon: tap it to send the ride straight via LocalSend; if no target is chosen yet, the device picker appears first. Where exactly the entry shows up is up to the phone maker – sometimes only on the second page.
 
 ## 8. Connect your training app
 

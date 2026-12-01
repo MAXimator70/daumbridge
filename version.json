@@ -1,6 +1,6 @@
 {
-  "version": "0.9.23",
-  "build": 49,
+  "version": "0.9.24",
+  "build": 50,
   "url": "https://raw.githubusercontent.com/MAXimator70/daumbridge/main/DaumBridge.apk",
-  "notes": "- LocalSend: Ziel direkt beim Senden wählen\n- Diagramm-Skalen ohne Verzerrung durch Anfahren/Ausrollen\n- Dokumentation mit neuen Screenshots"
+  "notes": "- LocalSend direkt im Teilen-Menü"
 }
