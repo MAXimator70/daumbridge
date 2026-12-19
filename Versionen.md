@@ -1,5 +1,9 @@
 # Versionen
 
+## 0.9.26 (Build 52) - 19.12.2026
+- Teilen-Menü: Die LocalSend-Einträge tragen jetzt den richtigen Gerätenamen (vorher hießen alle wie das erste Gerät) und senden sicher an das gewählte Gerät
+- Bis zu 8 Geräte erscheinen im Teilen-Menü
+
 ## 0.9.25 (Build 51) - 19.12.2026
 - LocalSend: mehrere Geräte speichern - jedes mit eigenem Schalter "nach dem Training senden" (auch an mehrere nacheinander)
 - Training und Zusammenfassung: ein Eintrag je Gerät ("An ... senden", mit ✓ gesendet) plus "An neues Gerät senden ..."

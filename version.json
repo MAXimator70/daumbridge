@@ -1,6 +1,6 @@
 {
-  "version": "0.9.25",
-  "build": 51,
+  "version": "0.9.26",
+  "build": 52,
   "url": "https://raw.githubusercontent.com/MAXimator70/daumbridge/main/DaumBridge.apk",
-  "notes": "- LocalSend: mehrere Geräte, je eigener Schalter fürs Autosenden\n- Entfernen per Wischen, Umbenennen per Antippen"
+  "notes": "- Teilen-Menü: richtige Gerätenamen bei mehreren LocalSend-Geräten"
 }

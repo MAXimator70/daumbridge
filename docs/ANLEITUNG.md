@@ -2,7 +2,7 @@
 
 🇬🇧 **[English version](en/GUIDE.md)** · [← Zurück zur Übersicht](../README.md)
 
-Stand: Version 0.9.25
+Stand: Version 0.9.26
 
 **Inhalt:** [1. Installieren](#1-installieren) · [2. Daum-Adapter koppeln](#2-daum-adapter-koppeln-einmalig) · [3. Die Startseite](#3-die-startseite) · [4. Training](#4-training) · [5. Querformat](#5-querformat) · [6. Gespeicherte Trainings](#6-gespeicherte-trainings) · [7. Trainings weitergeben](#7-trainings-weitergeben) · [8. Mit der Trainings-App verbinden](#8-mit-der-trainings-app-verbinden) · [9. Pulsgurt](#9-pulsgurt-optional) · [10. Fahrerprofile](#10-fahrerprofile) · [11. Pulszonen](#11-pulszonen-und-zonenfarben) · [12. Smart, ERG und SIM](#12-smart-erg-und-sim) · [13. Einstellungen im Überblick](#13-einstellungen-im-überblick)
 
@@ -125,7 +125,7 @@ LocalSend muss auf dem Empfänger **geöffnet** sein (nicht nur im Hintergrund),
 
 ### Teilen
 
-**Training teilen (FIT) …** bzw. **Teilen …** öffnet das Teilen-Menü von Android – jede App, die Dateien annimmt (Telegram, Google Drive, Dropbox, Synology Drive, MaxUp …). Dort steht zusätzlich **je gespeichertem Gerät ein Eintrag „Name (LocalSend)“** mit dem DaumBridge-Symbol: antippen schickt das Training direkt dorthin. Ist noch kein Gerät gespeichert, heißt der Eintrag **„iPhone (LocalSend)“** und öffnet zuerst die Gerätesuche. Wo genau der Eintrag steht, legt der Handyhersteller fest – manchmal erst auf der zweiten Seite.
+**Training teilen (FIT) …** bzw. **Teilen …** öffnet das Teilen-Menü von Android – jede App, die Dateien annimmt (Telegram, Google Drive, Dropbox, Synology Drive, MaxUp …). Dort steht zusätzlich **je gespeichertem Gerät ein Eintrag „Name (LocalSend)“** (bis zu 8) mit dem DaumBridge-Symbol: antippen schickt das Training direkt dorthin. Ist noch kein Gerät gespeichert, heißt der Eintrag **„iPhone (LocalSend)“** und öffnet zuerst die Gerätesuche. Wo genau der Eintrag steht, legt der Handyhersteller fest – manchmal erst auf der zweiten Seite.
 
 ## 8. Mit der Trainings-App verbinden
 
