@@ -2,7 +2,7 @@
 
 🇩🇪 **[Deutsche Version](../ANLEITUNG.md)** · [← Back to overview](../../README.en.md)
 
-Version 0.9.24. The app itself is in German; German labels are shown in *italics* or **bold** with a translation where helpful.
+Version 0.9.25. The app itself is in German; German labels are shown in *italics* or **bold** with a translation where helpful.
 
 **Contents:** [1. Install](#1-install) · [2. Pair the Daum adapter](#2-pair-the-daum-adapter-once) · [3. Home screen](#3-home-screen) · [4. Riding](#4-riding) · [5. Landscape](#5-landscape) · [6. Saved rides](#6-saved-rides) · [7. Sharing rides](#7-sharing-rides) · [8. Connect your training app](#8-connect-your-training-app) · [9. Heart rate strap](#9-heart-rate-strap-optional) · [10. Rider profiles](#10-rider-profiles) · [11. Heart rate zones](#11-heart-rate-zones-and-zone-colours) · [12. Smart, ERG and SIM](#12-smart-erg-and-sim) · [13. Settings overview](#13-settings-overview)
 
@@ -51,7 +51,7 @@ No original Daum adapter? A standard Bluetooth RS232 adapter works too – see [
 4. The chart card shows **power** (yellow) and **cadence** (blue) at the top, **heart rate** (red) below. Swipe right to scroll back, **double-tap** returns to live.
 5. **Auto-pause:** the **⏸ Auto-Pause** pill in the duration card turns it on (green) or off (grey). When on, the clock stops if you don't pedal for more than 5 seconds – the pill shows yellow **PAUSE** and the time turns yellow. Pauses don't count towards duration, averages, zone time or the FIT file.
 6. Done? Tap **Stopp** – the **summary** appears (duration, distance, speed, power, normalized power, work in kJ, heart rate, time in zones).
-7. In the summary: **Training teilen (FIT) …** (share), **An … senden (LocalSend)** and – if set up – **Per E-Mail**. The summary stays open while sharing.
+7. In the summary: **Training teilen (FIT) …** (share), one **An … senden (LocalSend)** button per saved device, **An neues Gerät senden …** (send to a new device) and – if set up – **Per E-Mail**. The summary stays open while sharing.
 
 **Reading the chart:**
 - The scales adjust automatically: **power** (left scale), **cadence** (its own blue scale on the right) and **heart rate** each fill about **80 %** of their area, so even small changes are visible. When the values change, the scale glides smoothly.
@@ -86,7 +86,8 @@ Every ride of 30 seconds or more stays saved on the phone – until you delete i
 |---|---|
 | **Diagramm ansehen** (view chart) | opens the ride in landscape (see below) |
 | **Teilen …** (share) | Android share menu: Telegram, Google Drive, Dropbox, Synology, MaxUp … |
-| **An … senden** (send to …) | via LocalSend to the iPhone; if no device is chosen yet: **An iPhone senden – Ziel wählen** (choose target) |
+| **An … senden** (send to …) | via LocalSend – one entry per saved device, with **✓ gesendet** (sent) if the ride is already there |
+| **An neues Gerät senden …** (send to new device) | searches the Wi-Fi, saves the device and sends (with no saved devices: **An iPhone senden – Gerät hinzufügen**) |
 | **Per E-Mail** | only if an address is set |
 | **Löschen** (delete, red) | asks first, cannot be undone |
 
@@ -111,11 +112,12 @@ The FIT file contains power, cadence, heart rate, speed and distance **second by
 DaumBridge sends rides straight to a device on the same Wi-Fi running the free app **LocalSend** – e.g. an iPhone. No extra app is needed on the Android phone.
 
 1. On the iPhone install **LocalSend** from the App Store, open it and allow “Local Network”. Tip: turn on **Quick Save** in LocalSend so no accepting is needed.
-2. In DaumBridge: **Settings → An das iPhone (LocalSend) → Ziel-Gerät** (target device) – DaumBridge searches the Wi-Fi, tap your iPhone. Or right when sending: if no target is chosen yet, the entry reads **An iPhone senden – Ziel wählen** and opens the same device picker.
-3. With **Nach dem Training senden** (send after the ride) on, the FIT file goes to the iPhone automatically on stop. The summary shows sending, “✓ gesendet” (sent) or a hint if the iPhone wasn't reachable.
-4. On the iPhone the file is in the **Files** app in the LocalSend folder – tap it, share, e.g. to MaxUp.
+2. In DaumBridge: **Settings → An das iPhone (LocalSend) → + Gerät hinzufügen** (add device) – DaumBridge searches the Wi-Fi, tap the device. It is saved. Or right when sending via **An neues Gerät senden …**.
+3. **Several devices** are possible (e.g. your iPhone, your partner's, a PC running LocalSend). Each one is listed in the settings with its own **send after the ride** switch: when on, the FIT file goes there automatically on stop – to several one after another. The summary shows sending, “✓ gesendet” (sent) or a hint if a device wasn't reachable.
+4. **Rename:** tap the device in the settings. **Remove:** **swipe the device left** – a red *Entfernen* (remove) appears behind it; swipe past half the width and it's gone. For a few seconds **Rückgängig** (undo) appears in its place.
+5. On the iPhone the file is in the **Files** app in the LocalSend folder – tap it, share, e.g. to MaxUp.
 
-LocalSend has to be **open** on the receiving device while sending. The target device is stored **per phone** – if several people ride with their own phones, each sets it up once. If sending fails (especially from older phones with Android 7): on the iPhone, turn off **Encryption** in the LocalSend settings.
+LocalSend has to be **open** (not just in the background) on the receiving device while searching or sending. Devices are stored **per phone** – if several people ride with their own phones, each sets it up once. If sending fails (especially from older phones with Android 7): on the iPhone, turn off **Encryption** in the LocalSend settings.
 
 ### By e-mail
 
@@ -123,7 +125,7 @@ Enter an address under **Settings → Per E-Mail → E-Mail-Adresse**. The summa
 
 ### Share
 
-**Training teilen (FIT) …** or **Teilen …** opens the Android share menu – any app that accepts files (Telegram, Google Drive, Dropbox, Synology Drive, MaxUp …). It also contains the entry **“iPhone (LocalSend)”** (or your target's name once chosen) with the DaumBridge icon: tap it to send the ride straight via LocalSend; if no target is chosen yet, the device picker appears first. Where exactly the entry shows up is up to the phone maker – sometimes only on the second page.
+**Training teilen (FIT) …** or **Teilen …** opens the Android share menu – any app that accepts files (Telegram, Google Drive, Dropbox, Synology Drive, MaxUp …). It also contains **one entry “Name (LocalSend)” per saved device** with the DaumBridge icon: tap it to send the ride straight there. If no device is saved yet, the entry reads **“iPhone (LocalSend)”** and opens the device search first. Where exactly the entry shows up is up to the phone maker – sometimes only on the second page.
 
 ## 8. Connect your training app
 
@@ -226,7 +228,7 @@ While riding, the **Puls** (heart rate) and **Leistung** (power) tiles change co
 | **Geräte** (devices) | Daum adapter, heart rate strap (search, choose, disconnect), **Puls nie vom Daum nehmen** (on by default), pair new device |
 | **Trainer** | **Smart** on/off, **Fahrradtyp** (bike type) |
 | **Training** | **Auto-Pause** |
-| **An das iPhone (LocalSend)** | target device, send after the ride, device name (how DaumBridge appears in LocalSend) |
+| **An das iPhone (LocalSend)** | saved devices with a *send after the ride* switch (tap = rename, swipe left = remove), + add device, device name (how DaumBridge appears in LocalSend) |
 | **Per E-Mail** | e-mail address, open after the ride |
 | **Erweitert** (advanced) | simulator strength, maximum and minimum power, bike weight, wheel circumference (for speed, default 2100 mm), Bluetooth name, old Daum firmware, keep screen on, polling interval, log, *Auf Standard zurücksetzen* (reset to defaults – profiles and devices are kept) |
 | **App** | check for updates, about DaumBridge |

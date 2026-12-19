@@ -43,7 +43,7 @@
 <main>
 <article>
 <h1 id="daumbridge--anleitung">DaumBridge – Anleitung</h1>
-<p>Stand: Version 0.9.24</p>
+<p>Stand: Version 0.9.25</p>
 <p><strong>Inhalt:</strong> <a href="#1-installieren">1. Installieren</a> · <a href="#2-daum-adapter-koppeln-einmalig">2. Daum-Adapter koppeln</a> · <a href="#3-die-startseite">3. Die Startseite</a> · <a href="#4-training">4. Training</a> · <a href="#5-querformat">5. Querformat</a> · <a href="#6-gespeicherte-trainings">6. Gespeicherte Trainings</a> · <a href="#7-trainings-weitergeben">7. Trainings weitergeben</a> · <a href="#8-mit-der-trainings-app-verbinden">8. Mit der Trainings-App verbinden</a> · <a href="#9-pulsgurt-optional">9. Pulsgurt</a> · <a href="#10-fahrerprofile">10. Fahrerprofile</a> · <a href="#11-pulszonen-und-zonenfarben">11. Pulszonen</a> · <a href="#12-smart-erg-und-sim">12. Smart, ERG und SIM</a> · <a href="#13-einstellungen-im-überblick">13. Einstellungen im Überblick</a></p>
 <h2 id="1-installieren">1. Installieren</h2>
 <ol>
@@ -89,7 +89,7 @@
 <li>Die Diagramm-Karte zeigt <strong>Leistung</strong> (gelb) und <strong>Kadenz</strong> (blau) oben, <strong>Puls</strong> (rot) unten. Mit dem Finger nach rechts wischen blättert zurück, <strong>Doppeltipp</strong> springt wieder auf live.</li>
 <li><strong>Auto-Pause:</strong> Das Schild <strong>⏸ Auto-Pause</strong> in der Dauer-Karte schaltet sie ein (grün) oder aus (grau). Eingeschaltet hält die Uhr an, wenn du länger als 5 Sekunden nicht trittst – das Schild zeigt dann gelb <strong>PAUSE</strong>, die Zeit wird gelb. Pausen zählen nicht in Dauer, Durchschnitte, Zonenzeit und FIT-Datei.</li>
 <li>Fertig? <strong>Stopp</strong> tippen – danach erscheint die <strong>Zusammenfassung</strong> (Dauer, Strecke, Leistung, Normalized Power, Arbeit in kJ, Puls, Zeit in Pulszonen).</li>
-<li>In der Zusammenfassung: <strong>Training teilen (FIT) …</strong>, <strong>An … senden (LocalSend)</strong> und – wenn eingestellt – <strong>Per E-Mail</strong>. Die Zusammenfassung bleibt beim Teilen offen.</li>
+<li>In der Zusammenfassung: <strong>Training teilen (FIT) …</strong>, je gespeichertem Gerät ein Knopf <strong>An … senden (LocalSend)</strong>, dazu <strong>An neues Gerät senden …</strong> und – wenn eingestellt – <strong>Per E-Mail</strong>. Die Zusammenfassung bleibt beim Teilen offen.</li>
 </ol>
 <p><strong>So liest du das Diagramm:</strong>
 - Die Skalen passen sich automatisch an: <strong>Leistung</strong> (Skala links), <strong>Kadenz</strong> (eigene blaue Skala rechts) und <strong>Puls</strong> füllen jeweils rund <strong>80 %</strong> ihrer Fläche – auch kleine Unterschiede sind gut sichtbar. Wenn sich die Werte ändern, gleitet die Skala weich mit.
@@ -132,7 +132,11 @@
 </tr>
 <tr>
 <td><strong>An … senden</strong></td>
-<td>per LocalSend ans iPhone; ist noch kein Gerät gewählt: <strong>An iPhone senden – Ziel wählen</strong></td>
+<td>per LocalSend – ein Eintrag je gespeichertem Gerät, mit <strong>✓ gesendet</strong>, wenn das Training schon dort ist</td>
+</tr>
+<tr>
+<td><strong>An neues Gerät senden …</strong></td>
+<td>sucht ein Gerät im WLAN, speichert es und sendet (ohne gespeicherte Geräte: <strong>An iPhone senden – Gerät hinzufügen</strong>)</td>
 </tr>
 <tr>
 <td><strong>Per E-Mail</strong></td>
@@ -160,15 +164,16 @@
 <p>DaumBridge schickt Trainings direkt an ein Gerät im selben WLAN, auf dem die kostenlose App <strong>LocalSend</strong> läuft – z. B. ein iPhone. Auf dem Android-Handy ist keine zusätzliche App nötig.</p>
 <ol>
 <li>Auf dem iPhone <strong>LocalSend</strong> aus dem App Store installieren, öffnen und „Lokales Netzwerk“ erlauben. Tipp: in LocalSend <strong>Schnellspeichern</strong> einschalten, dann ist kein Annehmen nötig.</li>
-<li>In DaumBridge: <strong>Einstellungen → An das iPhone (LocalSend) → Ziel-Gerät</strong> – DaumBridge sucht im WLAN, iPhone antippen. Alternativ direkt beim Senden: Ist noch kein Ziel gewählt, steht dort <strong>An iPhone senden – Ziel wählen</strong> und öffnet dieselbe Geräteauswahl.</li>
-<li><strong>Nach dem Training senden</strong> eingeschaltet: Beim Stopp geht die FIT-Datei automatisch ans iPhone. Die Zusammenfassung zeigt „Sende …“, „✓ gesendet“ oder einen Hinweis, falls das iPhone nicht erreichbar war.</li>
+<li>In DaumBridge: <strong>Einstellungen → An das iPhone (LocalSend) → + Gerät hinzufügen</strong> – DaumBridge sucht im WLAN, Gerät antippen. Es wird gespeichert. Alternativ direkt beim Senden über <strong>An neues Gerät senden …</strong>.</li>
+<li><strong>Mehrere Geräte</strong> sind möglich (z. B. dein iPhone, das deiner Partnerin, ein PC mit LocalSend). Jedes steht in den Einstellungen mit eigenem Schalter <strong>nach dem Training senden</strong>: Eingeschaltet geht die FIT-Datei beim Stopp automatisch dorthin – an mehrere nacheinander. Die Zusammenfassung zeigt „Sende …“, „✓ gesendet“ oder einen Hinweis, falls ein Gerät nicht erreichbar war.</li>
+<li><strong>Umbenennen:</strong> Gerät in den Einstellungen antippen. <strong>Entfernen:</strong> Gerät <strong>nach links wischen</strong> – dahinter erscheint rot <em>Entfernen</em>; über die halbe Breite gewischt ist es weg. An seiner Stelle steht ein paar Sekunden <strong>Rückgängig</strong>.</li>
 <li>Auf dem iPhone liegt die Datei in der <strong>Dateien</strong>-App im Ordner LocalSend – antippen, teilen, z. B. an MaxUp.</li>
 </ol>
-<p>LocalSend muss auf dem Empfänger <strong>geöffnet</strong> sein, wenn gesendet wird. Das Ziel-Gerät wird <strong>pro Handy</strong> gespeichert – fahren mehrere mit eigenem Handy, richtet jeder es einmal ein. Klappt das Senden nicht (vor allem von älteren Handys mit Android 7): in LocalSend am iPhone unter Einstellungen <strong>Verschlüsselung</strong> ausschalten.</p>
+<p>LocalSend muss auf dem Empfänger <strong>geöffnet</strong> sein (nicht nur im Hintergrund), wenn gesucht oder gesendet wird. Die Geräte werden <strong>pro Handy</strong> gespeichert – fahren mehrere mit eigenem Handy, richtet jeder es einmal ein. Klappt das Senden nicht (vor allem von älteren Handys mit Android 7): in LocalSend am iPhone unter Einstellungen <strong>Verschlüsselung</strong> ausschalten.</p>
 <h3 id="per-e-mail">Per E-Mail</h3>
 <p><strong>Einstellungen → Per E-Mail → E-Mail-Adresse</strong> eintragen. Dann gibt es in der Zusammenfassung und unter Menü ☰ → <em>Trainings</em> den Eintrag <strong>Per E-Mail</strong>: Die Mail-App öffnet sich mit Empfänger, Betreff, Kennzahlen und der FIT-Datei im Anhang – nur noch <strong>Senden</strong> tippen. Mit <strong>Nach dem Training öffnen</strong> geht die fertige Mail beim Stopp von selbst auf.</p>
 <h3 id="teilen">Teilen</h3>
-<p><strong>Training teilen (FIT) …</strong> bzw. <strong>Teilen …</strong> öffnet das Teilen-Menü von Android – jede App, die Dateien annimmt (Telegram, Google Drive, Dropbox, Synology Drive, MaxUp …). Ganz vorne steht dort zusätzlich der Eintrag <strong>„iPhone (LocalSend)“</strong> (mit gewähltem Ziel: dessen Name) mit dem DaumBridge-Symbol: antippen schickt das Training direkt per LocalSend; ist noch kein Ziel gewählt, kommt zuerst die Geräteauswahl. Wo genau der Eintrag steht, legt der Handyhersteller fest – manchmal erst auf der zweiten Seite.</p>
+<p><strong>Training teilen (FIT) …</strong> bzw. <strong>Teilen …</strong> öffnet das Teilen-Menü von Android – jede App, die Dateien annimmt (Telegram, Google Drive, Dropbox, Synology Drive, MaxUp …). Dort steht zusätzlich <strong>je gespeichertem Gerät ein Eintrag „Name (LocalSend)“</strong> mit dem DaumBridge-Symbol: antippen schickt das Training direkt dorthin. Ist noch kein Gerät gespeichert, heißt der Eintrag <strong>„iPhone (LocalSend)“</strong> und öffnet zuerst die Gerätesuche. Wo genau der Eintrag steht, legt der Handyhersteller fest – manchmal erst auf der zweiten Seite.</p>
 <h2 id="8-mit-der-trainings-app-verbinden">8. Mit der Trainings-App verbinden</h2>
 <p>DaumBridge erscheint in der Trainings-App als Smart-Trainer mit dem Namen <strong>DaumBridge</strong> (änderbar unter <em>Einstellungen → Erweitert → Bluetooth-Name</em>). Manche Apps hängen eine Nummer an, z. B. „DaumBridge-4874“ – das ist richtig so.</p>
 <h3 id="zwift">Zwift</h3>
@@ -298,7 +303,7 @@
 </tr>
 <tr>
 <td><strong>An das iPhone (LocalSend)</strong></td>
-<td>Ziel-Gerät, Nach dem Training senden, Gerätename (so heißt DaumBridge in LocalSend)</td>
+<td>gespeicherte Geräte mit Schalter <em>nach dem Training senden</em> (antippen = umbenennen, nach links wischen = entfernen), + Gerät hinzufügen, Gerätename (so heißt DaumBridge in LocalSend)</td>
 </tr>
 <tr>
 <td><strong>Per E-Mail</strong></td>

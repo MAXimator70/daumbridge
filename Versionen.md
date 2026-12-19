@@ -1,5 +1,12 @@
 # Versionen
 
+## 0.9.25 (Build 51) - 19.12.2026
+- LocalSend: mehrere Geräte speichern - jedes mit eigenem Schalter "nach dem Training senden" (auch an mehrere nacheinander)
+- Training und Zusammenfassung: ein Eintrag je Gerät ("An ... senden", mit ✓ gesendet) plus "An neues Gerät senden ..."
+- Teilen-Menü: ein LocalSend-Eintrag je gespeichertem Gerät
+- Einstellungen: Gerät antippen = umbenennen, nach links wischen = entfernen (mit Rückgängig)
+- Das bisherige Ziel wird beim Update übernommen
+
 ## 0.9.24 (Build 50) - 01.12.2026
 - Teilen-Menü: neuer Eintrag "iPhone (LocalSend)" mit DaumBridge-Symbol - schickt das Training direkt per LocalSend, ohne gewähltes Ziel erst die Geräteauswahl
 

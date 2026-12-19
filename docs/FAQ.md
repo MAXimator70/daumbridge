@@ -100,8 +100,11 @@ Stürzt DaumBridge ab, zeigt die App beim nächsten Start einen Absturzbericht, 
 **Wie kommen meine Trainings aufs iPhone (z. B. in MaxUp)?**
 Am einfachsten mit **LocalSend**: auf dem iPhone die kostenlose App LocalSend installieren und öffnen, in DaumBridge unter Einstellungen → *An das iPhone (LocalSend)* das iPhone wählen. Danach geht jedes Training beim Stopp automatisch übers WLAN ans iPhone (Dateien-App → LocalSend). Alternativ **per E-Mail** (Einstellungen → *Per E-Mail*). Per Bluetooth geht es nicht – das iPhone nimmt von Android-Handys keine Dateien per Bluetooth an.
 
-**Bei einem Handy fehlt der Eintrag „An … senden“ / es steht „Ziel wählen“.**
-Das Ziel-Gerät für LocalSend wird **pro Handy** gespeichert. Auf einem Handy, auf dem noch keins gewählt wurde, steht **An iPhone senden – Ziel wählen**: antippen, iPhone (mit geöffnetem LocalSend) auswählen – danach wird gesendet und das Ziel gemerkt. Oder vorab unter *Einstellungen → An das iPhone (LocalSend) → Ziel-Gerät*.
+**Kann ich an mehrere Geräte senden?**
+Ja. Unter *Einstellungen → An das iPhone (LocalSend)* beliebig viele Geräte mit **+ Gerät hinzufügen** speichern. Beim Training gibt es je Gerät einen Eintrag **An … senden**, im Teilen-Menü ebenso. Mit dem Schalter je Gerät wählst du, wohin nach jedem Training automatisch gesendet wird. Entfernen: Gerät nach links wischen (mit Rückgängig).
+
+**Bei einem Handy steht nur „An iPhone senden – Gerät hinzufügen“.**
+Die Geräte für LocalSend werden **pro Handy** gespeichert. Auf diesem Handy ist noch keins gespeichert: antippen, iPhone (mit geöffnetem LocalSend) auswählen – danach wird gesendet und das Gerät gemerkt.
 
 **Kann ich ein altes Training nochmal ansehen?**
 Ja: Menü ☰ → *Trainings* → Training antippen → **Diagramm ansehen**. Das Training öffnet sich im Querformat mit Durchschnitts- und Maximalwerten links, dem Diagramm über das ganze Training rechts und der Zeit in Pulszonen unten. Zoomen mit zwei Fingern, Doppeltipp zeigt wieder alles.

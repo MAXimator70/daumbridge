@@ -100,8 +100,11 @@ If DaumBridge crashes, it shows a crash report on the next start, which you can 
 **How do I get my rides onto an iPhone (e.g. into MaxUp)?**
 Easiest with **LocalSend**: install the free LocalSend app on the iPhone and open it, then pick the iPhone in DaumBridge under Settings → *An das iPhone (LocalSend)*. From then on every ride goes to the iPhone over Wi-Fi automatically when you stop (Files app → LocalSend). Alternatively **by e-mail** (Settings → *Per E-Mail*). Bluetooth won't work – iPhones don't accept files from Android phones over Bluetooth.
 
-**On one phone the “An … senden” entry is missing / it says “Ziel wählen”.**
-The LocalSend target device is stored **per phone**. On a phone where none has been chosen yet, the entry reads **An iPhone senden – Ziel wählen** (send to iPhone – choose target): tap it, pick the iPhone (with LocalSend open) – the ride is sent and the target remembered. Or set it beforehand under *Settings → An das iPhone (LocalSend) → Ziel-Gerät*.
+**Can I send to several devices?**
+Yes. Under *Settings → An das iPhone (LocalSend)* save as many devices as you like with **+ Gerät hinzufügen** (add device). Each ride then offers one **An … senden** entry per device, and so does the share menu. The switch per device decides where rides go automatically after every ride. To remove one, swipe it left (with undo).
+
+**On one phone it only says “An iPhone senden – Gerät hinzufügen”.**
+LocalSend devices are stored **per phone**. None is saved on this phone yet: tap it, pick the iPhone (with LocalSend open) – the ride is sent and the device remembered.
 
 **Can I look at an old ride again?**
 Yes: menu ☰ → *Trainings* → tap the ride → **Diagramm ansehen** (view chart). The ride opens in landscape with averages and maximums on the left, the chart of the whole ride on the right and the time in heart-rate zones below. Zoom with two fingers, double-tap shows everything again.
