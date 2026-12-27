@@ -112,6 +112,12 @@ Yes: menu ☰ → *Trainings* → tap the ride → **Diagramm ansehen** (view ch
 **Is the chart included in the FIT file?**
 The data is – power, cadence, heart rate, speed and distance second by second. The picture itself isn't: MaxUp, Strava, Garmin Connect and others draw their own charts on import. The target app calculates heart-rate zones from its own settings.
 
+**Two of us ride with the same phone. Will our rides get mixed up?**
+No, if each of you has a profile. Rides, iPhone for LocalSend, e-mail address and comparisons are kept separate per profile, and the profile colour shows who is riding. If the wrong profile was active, tap the right rider under **Gefahren von** (ridden by) after stopping.
+
+**How does DaumBridge know which workout I rode?**
+The training app doesn't send the name. You enter it once; when you ride the same ERG workout again, DaumBridge recognises it by its power targets and suggests the name.
+
 **LocalSend can't find my iPhone.**
 LocalSend has to be open on the iPhone, “Local Network” must be allowed (iPhone Settings → LocalSend), and both devices must be on the same Wi-Fi. Guest networks and routers that isolate devices from each other stop them from seeing each other.
 

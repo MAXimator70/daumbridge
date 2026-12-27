@@ -2,7 +2,7 @@
 
 🇬🇧 **[English version](en/GUIDE.md)** · [← Zurück zur Übersicht](../README.md)
 
-Stand: Version 0.9.26
+Stand: Version 0.9.27
 
 **Inhalt:** [1. Installieren](#1-installieren) · [2. Daum-Adapter koppeln](#2-daum-adapter-koppeln-einmalig) · [3. Die Startseite](#3-die-startseite) · [4. Training](#4-training) · [5. Querformat](#5-querformat) · [6. Gespeicherte Trainings](#6-gespeicherte-trainings) · [7. Trainings weitergeben](#7-trainings-weitergeben) · [8. Mit der Trainings-App verbinden](#8-mit-der-trainings-app-verbinden) · [9. Pulsgurt](#9-pulsgurt-optional) · [10. Fahrerprofile](#10-fahrerprofile) · [11. Pulszonen](#11-pulszonen-und-zonenfarben) · [12. Smart, ERG und SIM](#12-smart-erg-und-sim) · [13. Einstellungen im Überblick](#13-einstellungen-im-überblick)
 
@@ -38,7 +38,7 @@ Kein originaler Daum-Adapter? Ein handelsüblicher Bluetooth-RS232-Adapter geht 
 - **Chips in der Mitte:** **Daum** (Verbindung zum Ergometer), **BT** (Trainings-Apps, die verbunden sind; die Zahl zeigt wie viele) und **Puls** (Pulsgurt). Grau = aus, gelb = wird gesucht/aufgebaut, grün = verbunden. Antippen zeigt das Fenster **Verbindungen** mit allen Details.
 - **Menü ☰ oben rechts:** Einstellungen, **Trainings** (gespeicherte Fahrten), Protokoll, Nach Update suchen, Info.
 - **Diagramm-Karte:** zeigt beim Fahren Leistung, Kadenz und Puls der letzten 10 Minuten (siehe [Training](#4-training)). Einfaches Antippen dreht die Karte zum Logo und zurück.
-- **Dauer-Karte:** Fahrzeit, dahinter der aktive Fahrer („DAUER · FAHRER“) – antippen wechselt den Fahrer, solange kein Training läuft. Rechts oben der Schalter **⏸ Auto-Pause**.
+- **Dauer-Karte:** Fahrzeit, darüber der aktive Fahrer als Schild in **seiner Profilfarbe**, dazu der Rand der Karte in derselben Farbe. Antippen wechselt den Fahrer oder legt ein neues Profil an, solange kein Training läuft. Rechts oben der Schalter **⏸ Auto-Pause**.
 - **Kacheln:** Steigung, Modus (frei/ERG/SIM), Kadenz, Tempo, Strecke, Puls und Leistung, jeweils mit Ø und Max.
 - **Zeit in Pulszonen:** Streifen mit den Anteilen der Pulszonen an der bisher gefahrenen Zeit.
 - **Unten:** **Smart ist EIN/AUS** (siehe [Smart, ERG und SIM](#12-smart-erg-und-sim)) und **Verbinden** bzw. während des Trainings **Stopp**.
@@ -52,6 +52,9 @@ Kein originaler Daum-Adapter? Ein handelsüblicher Bluetooth-RS232-Adapter geht 
 5. **Auto-Pause:** Das Schild **⏸ Auto-Pause** in der Dauer-Karte schaltet sie ein (grün) oder aus (grau). Eingeschaltet hält die Uhr an, wenn du länger als 5 Sekunden nicht trittst – das Schild zeigt dann gelb **PAUSE**, die Zeit wird gelb. Pausen zählen nicht in Dauer, Durchschnitte, Zonenzeit und FIT-Datei.
 6. Fertig? **Stopp** tippen – danach erscheint die **Zusammenfassung** (Dauer, Strecke, Leistung, Normalized Power, Arbeit in kJ, Puls, Zeit in Pulszonen).
 7. In der Zusammenfassung: **Training teilen (FIT) …**, je gespeichertem Gerät ein Knopf **An … senden (LocalSend)**, dazu **An neues Gerät senden …** und – wenn eingestellt – **Per E-Mail**. Die Zusammenfassung bleibt beim Teilen offen.
+8. **Name des Workouts:** oben in der Zusammenfassung eintippen, einen zuletzt benutzten antippen oder den Vorschlag **Übernehmen** – siehe [Workout-Namen](#workout-namen). Der Name ist freiwillig.
+9. **Gefahren von** (ab zwei Profilen): War das falsche Profil aktiv, hier den richtigen Fahrer antippen. Training und Empfänger-iPhone wechseln mit.
+10. **Automatisches Senden** wartet bis zu 60 Sekunden auf den Namen. Gesendet wird, sobald du den Namen speicherst, **Jetzt senden** oder **Fertig** tippst oder die App verlässt.
 
 **So liest du das Diagramm:**
 - Die Skalen passen sich automatisch an: **Leistung** (Skala links), **Kadenz** (eigene blaue Skala rechts) und **Puls** füllen jeweils rund **80 %** ihrer Fläche – auch kleine Unterschiede sind gut sichtbar. Wenn sich die Werte ändern, gleitet die Skala weich mit.
@@ -80,18 +83,31 @@ Handy quer drehen – das Training läuft einfach weiter.
 
 Jedes Training ab 30 Sekunden bleibt auf dem Handy gespeichert – bis du es löschst oder die App deinstallierst.
 
-**Menü ☰ → Trainings** listet alle Fahrten (neueste oben) mit Datum, Dauer, Strecke, Ø-Leistung, Ø-Puls und Fahrer. Bereits geteilte Trainings haben ein **✓** mit der App, an die geteilt wurde. Ein Training antippen bietet:
+**Menü ☰ → Trainings** zeigt die Fahrten des aktiven Fahrers (neueste oben) mit Workout-Name, Datum, Dauer, Strecke, Ø-Leistung und Ø-Puls. Bei mehreren Profilen wechselst du oben mit den farbigen Knöpfen zu den Trainings der anderen. Unter **Ohne Profil** stehen Trainings, deren Profil es nicht mehr gibt. Bereits geteilte Trainings haben ein **✓** mit der App, an die geteilt wurde. Ein Training antippen bietet:
 
 | Eintrag | Was passiert |
 |---|---|
 | **Diagramm ansehen** | öffnet das Training im Querformat (siehe unten) |
+| **Name vergeben …** / **Umbenennen …** | Workout benennen, auch bei alten Trainings; leeres Feld entfernt den Namen |
 | **Teilen …** | Teilen-Menü von Android: Telegram, Google Drive, Dropbox, Synology, MaxUp … |
-| **An … senden** | per LocalSend – ein Eintrag je gespeichertem Gerät, mit **✓ gesendet**, wenn das Training schon dort ist |
+| **An … senden** | per LocalSend – ein Eintrag je Gerät des Fahrers, mit **✓ gesendet**, wenn das Training schon dort ist |
 | **An neues Gerät senden …** | sucht ein Gerät im WLAN, speichert es und sendet (ohne gespeicherte Geräte: **An iPhone senden – Gerät hinzufügen**) |
 | **Per E-Mail** | nur wenn eine Adresse eingestellt ist |
+| **Anderem Profil zuordnen …** | das Training gehört danach einem anderen Fahrer |
 | **Löschen** (rot) | mit Rückfrage, lässt sich nicht rückgängig machen |
 
-**Aufräumen** (rot, unter der Liste) löscht mehrere auf einmal: älter als 3 Monate, älter als 1 Jahr, alle bereits geteilten oder alle – immer mit Rückfrage und Hinweis, wenn noch nicht geteilte dabei sind.
+**Aufräumen** (rot, unter der Liste) löscht mehrere Trainings des angezeigten Fahrers auf einmal: älter als 3 Monate, älter als 1 Jahr, alle bereits geteilten oder alle – immer mit Rückfrage und Hinweis, wenn noch nicht geteilte dabei sind.
+
+### Workout-Namen
+
+Die Trainings-App verrät DaumBridge den Namen des Workouts nicht, deshalb vergibst du ihn selbst. Fährst du ein **ERG-Workout** noch einmal, erkennt DaumBridge es an der Form der Watt-Vorgaben wieder und schlägt den Namen vor:
+
+- Der Vorschlag zeigt die Leistungskurve, das frühere Datum und den Unterschied, z. B. „heute 10 % stärker“. Eine unterwegs geänderte Intensität stört nicht.
+- **Verglichen wird nur mit deinen eigenen Trainings.** Hat ein anderer Fahrer das Workout benannt, bekommst du den Namen auch vorgeschlagen, aber ohne Prozentwert.
+- Bei sehr ähnlichen Workouts (z. B. 5 × 3 und 6 × 3 Minuten) oder nach einem Abbruch kann der Vorschlag falsch sein. Übernommen wird er nur, wenn du ihn antippst.
+- Im SIM-Modus, beim freien Fahren und mit *Smart AUS* gibt es keinen Vorschlag.
+
+Der Name steht auch in der FIT-Datei und im Dateinamen beim Weitergeben, z. B. `2026-12-19_Sweet-Spot-3x10.fit`, ab zwei Profilen mit Fahrer: `2026-12-19_Fahrer_Sweet-Spot-3x10.fit`. Bei ERG-Workouts enthält die Datei zusätzlich die Zielwatt je Sekunde (Entwicklerfeld `target_power`).
 
 ### Diagramm ansehen
 
@@ -113,7 +129,7 @@ DaumBridge schickt Trainings direkt an ein Gerät im selben WLAN, auf dem die ko
 
 1. Auf dem iPhone **LocalSend** aus dem App Store installieren, öffnen und „Lokales Netzwerk“ erlauben. Tipp: in LocalSend **Schnellspeichern** einschalten, dann ist kein Annehmen nötig.
 2. In DaumBridge: **Einstellungen → An das iPhone (LocalSend) → + Gerät hinzufügen** – DaumBridge sucht im WLAN, Gerät antippen. Es wird gespeichert. Alternativ direkt beim Senden über **An neues Gerät senden …**.
-3. **Mehrere Geräte** sind möglich (z. B. dein iPhone, das deiner Partnerin, ein PC mit LocalSend). Jedes steht in den Einstellungen mit eigenem Schalter **nach dem Training senden**: Eingeschaltet geht die FIT-Datei beim Stopp automatisch dorthin – an mehrere nacheinander. Die Zusammenfassung zeigt „Sende …“, „✓ gesendet“ oder einen Hinweis, falls ein Gerät nicht erreichbar war.
+3. **Mehrere Geräte** sind möglich (z. B. dein iPhone, das deiner Partnerin, ein PC mit LocalSend). Jedes steht in den Einstellungen mit eigenem Schalter **nach dem Training senden**: Eingeschaltet geht die FIT-Datei nach dem Stopp automatisch dorthin – an mehrere nacheinander. Gibt es mehrere Profile, **gehört jedes Gerät zu einem Fahrer** (Gerät antippen → **Gehört zu …**): Jeder bekommt nur seine eigenen Trainings. Die Zusammenfassung zeigt „Sende …“, „✓ gesendet“ oder einen Hinweis, falls ein Gerät nicht erreichbar war.
 4. **Umbenennen:** Gerät in den Einstellungen antippen. **Entfernen:** Gerät **nach links wischen** – dahinter erscheint rot *Entfernen*; über die halbe Breite gewischt ist es weg. An seiner Stelle steht ein paar Sekunden **Rückgängig**.
 5. Auf dem iPhone liegt die Datei in der **Dateien**-App im Ordner LocalSend – antippen, teilen, z. B. an MaxUp.
 
@@ -121,7 +137,7 @@ LocalSend muss auf dem Empfänger **geöffnet** sein (nicht nur im Hintergrund),
 
 ### Per E-Mail
 
-**Einstellungen → Per E-Mail → E-Mail-Adresse** eintragen. Dann gibt es in der Zusammenfassung und unter Menü ☰ → *Trainings* den Eintrag **Per E-Mail**: Die Mail-App öffnet sich mit Empfänger, Betreff, Kennzahlen und der FIT-Datei im Anhang – nur noch **Senden** tippen. Mit **Nach dem Training öffnen** geht die fertige Mail beim Stopp von selbst auf.
+**Einstellungen → Per E-Mail → E-Mail-Adresse** eintragen. Dann gibt es in der Zusammenfassung und unter Menü ☰ → *Trainings* den Eintrag **Per E-Mail**: Die Mail-App öffnet sich mit Empfänger, Betreff, Kennzahlen und der FIT-Datei im Anhang – nur noch **Senden** tippen. Mit **Nach dem Training öffnen** geht die fertige Mail nach dem Stopp von selbst auf, sobald der Workout-Name feststeht. Adresse und Schalter gelten je Profil.
 
 ### Teilen
 
@@ -166,12 +182,13 @@ Wichtig: Viele Gurte (z. B. **Polar H9**) erlauben nur **eine** Bluetooth-Verbin
 
 ## 10. Fahrerprofile
 
-Fahren mehrere Personen, bekommt jede ein eigenes Profil mit Geburtsdatum, Gewicht, FTP, Pulsgurt, Pulszonen und Simulatorstärke.
+Fahren mehrere Personen mit demselben Handy, bekommt jede ein eigenes Profil – ohne Passwort, der Wechsel ist ein Tipp. Jedes Profil hat **eigene Trainings**, eine **eigene Farbe**, ein **eigenes iPhone** für LocalSend, eine eigene E-Mail-Adresse sowie Geburtsdatum, Gewicht, FTP, Pulsgurt, Pulszonen und Simulatorstärke.
 
-- *Einstellungen → Fahrer* → **+ Neu** legt ein Profil an.
+- *Einstellungen → Fahrer* → **+ Neu** legt ein Profil an, ebenso ein Tipp auf den Fahrer auf der Startseite → **+ Neues Profil …**. Danach fragt DaumBridge, welches gespeicherte iPhone dazugehört, und bietet an, frühere Trainings zu übernehmen, die nur dorthin gesendet wurden.
 - Auf ein Profil tippen wählt es aus; das aktive Profil nochmal antippen → **umbenennen** oder **löschen**.
-- **Profil ›** öffnet eine eigene Seite mit Name, Geburtsdatum, Geschlecht, Gewicht und FTP.
-- Auf der Startseite steht der aktive Fahrer bei der **Dauer**. Antippen wechselt den Fahrer (wenn kein Training läuft).
+- **Profil ›** öffnet eine eigene Seite mit Name, **Farbe**, Geburtsdatum, Geschlecht, Gewicht und FTP.
+- Auf der Startseite steht der aktive Fahrer bei der **Dauer**. Antippen wechselt den Fahrer (wenn kein Training läuft). Wähle ihn **vor dem Start** – falls vergessen, geht es auch noch in der Zusammenfassung unter **Gefahren von**.
+- Ein gelöschtes Profil löscht keine Trainings: Sie stehen danach unter **Ohne Profil** und lassen sich neu zuordnen.
 
 Werte stellst du mit **Drehrädern** ein – keine Tastatur nötig:
 
@@ -224,11 +241,11 @@ Beim Fahren färben sich die Kacheln **Puls** und **Leistung** nach Zone. Die Le
 
 | Bereich | Einstellungen |
 |---|---|
-| **Fahrer** | Profile wählen, anlegen (+ Neu), umbenennen, löschen; *Profil ›* (Name, Geburtsdatum, Geschlecht, Gewicht, FTP); *Pulszonen ›* |
+| **Fahrer** | Profile wählen, anlegen (+ Neu), umbenennen, löschen; *Profil ›* (Name, Farbe, Geburtsdatum, Geschlecht, Gewicht, FTP); *Pulszonen ›* |
 | **Geräte** | Daum-Adapter, Pulsgurt (suchen, wählen, trennen), **Puls nie vom Daum nehmen** (ab Werk an), Neues Gerät koppeln |
 | **Trainer** | **Smart** ein/aus, **Fahrradtyp** |
 | **Training** | **Auto-Pause** |
-| **An das iPhone (LocalSend)** | gespeicherte Geräte mit Schalter *nach dem Training senden* (antippen = umbenennen, nach links wischen = entfernen), + Gerät hinzufügen, Gerätename (so heißt DaumBridge in LocalSend) |
+| **An das iPhone (LocalSend)** | gespeicherte Geräte mit Schalter *nach dem Training senden* (antippen = Fahrer zuordnen oder umbenennen, nach links wischen = entfernen), + Gerät hinzufügen, Gerätename (so heißt DaumBridge in LocalSend) |
 | **Per E-Mail** | E-Mail-Adresse, Nach dem Training öffnen |
 | **Erweitert** | Simulatorstärke, maximale und minimale Leistung, Fahrradgewicht, Radumfang (für das Tempo, Standard 2100 mm), Bluetooth-Name, alte Daum-Firmware, Bildschirm anlassen, Abfrage-Intervall, Protokoll, *Auf Standard zurücksetzen* (Profile und Geräte bleiben erhalten) |
 | **App** | Nach Update suchen, Über DaumBridge |

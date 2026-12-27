@@ -43,7 +43,7 @@
 <main>
 <article>
 <h1 id="daumbridge--user-guide">DaumBridge – User guide</h1>
-<p>Version 0.9.26. The app itself is in German; German labels are shown in <em>italics</em> or <strong>bold</strong> with a translation where helpful.</p>
+<p>Version 0.9.27. The app itself is in German; German labels are shown in <em>italics</em> or <strong>bold</strong> with a translation where helpful.</p>
 <p><strong>Contents:</strong> <a href="#1-install">1. Install</a> · <a href="#2-pair-the-daum-adapter-once">2. Pair the Daum adapter</a> · <a href="#3-home-screen">3. Home screen</a> · <a href="#4-riding">4. Riding</a> · <a href="#5-landscape">5. Landscape</a> · <a href="#6-saved-rides">6. Saved rides</a> · <a href="#7-sharing-rides">7. Sharing rides</a> · <a href="#8-connect-your-training-app">8. Connect your training app</a> · <a href="#9-heart-rate-strap-optional">9. Heart rate strap</a> · <a href="#10-rider-profiles">10. Rider profiles</a> · <a href="#11-heart-rate-zones-and-zone-colours">11. Heart rate zones</a> · <a href="#12-smart-erg-and-sim">12. Smart, ERG and SIM</a> · <a href="#13-settings-overview">13. Settings overview</a></p>
 <h2 id="1-install">1. Install</h2>
 <ol>
@@ -76,7 +76,7 @@
 <li><strong>Chips in the middle:</strong> <strong>Daum</strong> (connection to the ergometer), <strong>BT</strong> (connected training apps; the number shows how many) and <strong>Puls</strong> (heart rate strap). Grey = off, yellow = searching/connecting, green = connected. Tapping one opens the <strong>Verbindungen</strong> (connections) window with all details.</li>
 <li><strong>Menu ☰ top right:</strong> <em>Einstellungen</em> (settings), <strong>Trainings</strong> (saved rides), <em>Protokoll</em> (log), <em>Nach Update suchen</em> (check for updates), <em>Info</em>.</li>
 <li><strong>Chart card:</strong> while riding it shows power, cadence and heart rate of the last 10 minutes (see <a href="#4-riding">Riding</a>). A single tap flips the card to the logo and back.</li>
-<li><strong>Duration card:</strong> riding time, followed by the active rider (“DAUER · name”) – tap to switch rider while no ride is running. Top right the <strong>⏸ Auto-Pause</strong> switch.</li>
+<li><strong>Duration card:</strong> riding time, with the active rider above it as a label in <strong>their profile colour</strong>; the card's border has the same colour. Tap to switch rider or create a new profile while no ride is running. Top right the <strong>⏸ Auto-Pause</strong> switch.</li>
 <li><strong>Tiles:</strong> grade (<em>Steigung</em>), mode (<em>Modus</em>: free/ERG/SIM), cadence (<em>Kadenz</em>), speed (<em>Tempo</em>), distance (<em>Strecke</em>), heart rate (<em>Puls</em>) and power (<em>Leistung</em>), each with average (Ø) and maximum.</li>
 <li><strong>Zeit in Pulszonen</strong> (time in heart-rate zones): bar with each zone's share of the time ridden so far.</li>
 <li><strong>Bottom:</strong> <strong>Smart ist EIN/AUS</strong> (smart on/off, see <a href="#12-smart-erg-and-sim">Smart, ERG and SIM</a>) and <strong>Verbinden</strong> (connect), during a ride <strong>Stopp</strong>.</li>
@@ -90,6 +90,9 @@
 <li><strong>Auto-pause:</strong> the <strong>⏸ Auto-Pause</strong> pill in the duration card turns it on (green) or off (grey). When on, the clock stops if you don't pedal for more than 5 seconds – the pill shows yellow <strong>PAUSE</strong> and the time turns yellow. Pauses don't count towards duration, averages, zone time or the FIT file.</li>
 <li>Done? Tap <strong>Stopp</strong> – the <strong>summary</strong> appears (duration, distance, speed, power, normalized power, work in kJ, heart rate, time in zones).</li>
 <li>In the summary: <strong>Training teilen (FIT) …</strong> (share), one <strong>An … senden (LocalSend)</strong> button per saved device, <strong>An neues Gerät senden …</strong> (send to a new device) and – if set up – <strong>Per E-Mail</strong>. The summary stays open while sharing.</li>
+<li><strong>Name des Workouts</strong> (workout name): at the top of the summary, type a name, tap a recent one or accept the suggestion with <strong>Übernehmen</strong> – see <a href="#workout-names">Workout names</a>. The name is optional.</li>
+<li><strong>Gefahren von</strong> (ridden by, with two or more profiles): if the wrong profile was active, tap the right rider here. The ride and the receiving iPhone change with it.</li>
+<li><strong>Automatic sending</strong> waits up to 60 seconds for the name. The file is sent as soon as you save the name, tap <strong>Jetzt senden</strong> (send now) or <strong>Fertig</strong> (done), or leave the app.</li>
 </ol>
 <p><strong>Reading the chart:</strong>
 - The scales adjust automatically: <strong>power</strong> (left scale), <strong>cadence</strong> (its own blue scale on the right) and <strong>heart rate</strong> each fill about <strong>80 %</strong> of their area, so even small changes are visible. When the values change, the scale glides smoothly.
@@ -113,7 +116,7 @@
 </ul>
 <h2 id="6-saved-rides">6. Saved rides</h2>
 <p>Every ride of 30 seconds or more stays saved on the phone – until you delete it or uninstall the app.</p>
-<p><strong>Menu ☰ → Trainings</strong> lists all rides (newest first) with date, duration, distance, average power, average heart rate and rider. Rides already shared show a <strong>✓</strong> with the app they were shared to. Tap a ride for:</p>
+<p><strong>Menu ☰ → Trainings</strong> shows the active rider's rides (newest first) with workout name, date, duration, distance, average power and average heart rate. With several profiles, the coloured buttons at the top switch to the other riders' rides. <strong>Ohne Profil</strong> (no profile) holds rides whose profile no longer exists. Rides already shared show a <strong>✓</strong> with the app they were shared to. Tap a ride for:</p>
 <table>
 <thead>
 <tr>
@@ -127,12 +130,16 @@
 <td>opens the ride in landscape (see below)</td>
 </tr>
 <tr>
+<td><strong>Name vergeben …</strong> / <strong>Umbenennen …</strong> (name / rename)</td>
+<td>names the workout, also for old rides; an empty field removes the name</td>
+</tr>
+<tr>
 <td><strong>Teilen …</strong> (share)</td>
 <td>Android share menu: Telegram, Google Drive, Dropbox, Synology, MaxUp …</td>
 </tr>
 <tr>
 <td><strong>An … senden</strong> (send to …)</td>
-<td>via LocalSend – one entry per saved device, with <strong>✓ gesendet</strong> (sent) if the ride is already there</td>
+<td>via LocalSend – one entry per device of the rider, with <strong>✓ gesendet</strong> (sent) if the ride is already there</td>
 </tr>
 <tr>
 <td><strong>An neues Gerät senden …</strong> (send to new device)</td>
@@ -143,12 +150,25 @@
 <td>only if an address is set</td>
 </tr>
 <tr>
+<td><strong>Anderem Profil zuordnen …</strong> (assign to another profile)</td>
+<td>the ride then belongs to another rider</td>
+</tr>
+<tr>
 <td><strong>Löschen</strong> (delete, red)</td>
 <td>asks first, cannot be undone</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Aufräumen</strong> (clean up, red, below the list) deletes several at once: older than 3 months, older than 1 year, all already shared, or all – always asking first and warning if unshared rides are included.</p>
+<p><strong>Aufräumen</strong> (clean up, red, below the list) deletes several rides of the rider shown at once: older than 3 months, older than 1 year, all already shared, or all – always asking first and warning if unshared rides are included.</p>
+<h3 id="workout-names">Workout names</h3>
+<p>Training apps don't tell DaumBridge the workout's name, so you give it yourself. When you ride an <strong>ERG workout</strong> again, DaumBridge recognises it by the shape of its power targets and suggests the name:</p>
+<ul>
+<li>The suggestion shows the power curve, the earlier date and the difference, e.g. “heute 10 % stärker” (10 % stronger today). Changing the intensity during the ride doesn't matter.</li>
+<li><strong>Only your own rides are compared.</strong> If another rider named the workout, you still get the name suggested, but without a percentage.</li>
+<li>With very similar workouts (e.g. 5 × 3 and 6 × 3 minutes) or after stopping early the suggestion can be wrong. It is only used if you tap it.</li>
+<li>There is no suggestion in SIM mode, when riding freely or with <em>Smart AUS</em> (off).</li>
+</ul>
+<p>The name is also stored in the FIT file and used in the file name when sharing, e.g. <code>2026-12-19_Sweet-Spot-3x10.fit</code>, with two or more profiles including the rider: <code>2026-12-19_Rider_Sweet-Spot-3x10.fit</code>. For ERG workouts the file also contains the target power per second (developer field <code>target_power</code>).</p>
 <h3 id="view-chart">View chart</h3>
 <p>The ride opens in the familiar <strong>landscape view</strong> – the phone switches to landscape automatically:</p>
 <ul>
@@ -165,13 +185,13 @@
 <ol>
 <li>On the iPhone install <strong>LocalSend</strong> from the App Store, open it and allow “Local Network”. Tip: turn on <strong>Quick Save</strong> in LocalSend so no accepting is needed.</li>
 <li>In DaumBridge: <strong>Settings → An das iPhone (LocalSend) → + Gerät hinzufügen</strong> (add device) – DaumBridge searches the Wi-Fi, tap the device. It is saved. Or right when sending via <strong>An neues Gerät senden …</strong>.</li>
-<li><strong>Several devices</strong> are possible (e.g. your iPhone, your partner's, a PC running LocalSend). Each one is listed in the settings with its own <strong>send after the ride</strong> switch: when on, the FIT file goes there automatically on stop – to several one after another. The summary shows sending, “✓ gesendet” (sent) or a hint if a device wasn't reachable.</li>
+<li><strong>Several devices</strong> are possible (e.g. your iPhone, your partner's, a PC running LocalSend). Each one is listed in the settings with its own <strong>send after the ride</strong> switch: when on, the FIT file goes there automatically after the ride – to several one after another. With several profiles, <strong>each device belongs to one rider</strong> (tap the device → <strong>Gehört zu …</strong>, belongs to): everyone only gets their own rides. The summary shows sending, “✓ gesendet” (sent) or a hint if a device wasn't reachable.</li>
 <li><strong>Rename:</strong> tap the device in the settings. <strong>Remove:</strong> <strong>swipe the device left</strong> – a red <em>Entfernen</em> (remove) appears behind it; swipe past half the width and it's gone. For a few seconds <strong>Rückgängig</strong> (undo) appears in its place.</li>
 <li>On the iPhone the file is in the <strong>Files</strong> app in the LocalSend folder – tap it, share, e.g. to MaxUp.</li>
 </ol>
 <p>LocalSend has to be <strong>open</strong> (not just in the background) on the receiving device while searching or sending. Devices are stored <strong>per phone</strong> – if several people ride with their own phones, each sets it up once. If sending fails (especially from older phones with Android 7): on the iPhone, turn off <strong>Encryption</strong> in the LocalSend settings.</p>
 <h3 id="by-e-mail">By e-mail</h3>
-<p>Enter an address under <strong>Settings → Per E-Mail → E-Mail-Adresse</strong>. The summary and menu ☰ → <em>Trainings</em> then offer <strong>Per E-Mail</strong>: your mail app opens with recipient, subject, key figures and the FIT file attached – just tap <strong>Send</strong>. With <strong>Nach dem Training öffnen</strong> (open after the ride) the mail opens by itself on stop.</p>
+<p>Enter an address under <strong>Settings → Per E-Mail → E-Mail-Adresse</strong>. The summary and menu ☰ → <em>Trainings</em> then offer <strong>Per E-Mail</strong>: your mail app opens with recipient, subject, key figures and the FIT file attached – just tap <strong>Send</strong>. With <strong>Nach dem Training öffnen</strong> (open after the ride) the mail opens by itself after the ride, once the workout name is settled. Address and switch are stored per profile.</p>
 <h3 id="share">Share</h3>
 <p><strong>Training teilen (FIT) …</strong> or <strong>Teilen …</strong> opens the Android share menu – any app that accepts files (Telegram, Google Drive, Dropbox, Synology Drive, MaxUp …). It also contains <strong>one entry “Name (LocalSend)” per saved device</strong> (up to 8) with the DaumBridge icon: tap it to send the ride straight there. If no device is saved yet, the entry reads <strong>“iPhone (LocalSend)”</strong> and opens the device search first. Where exactly the entry shows up is up to the phone maker – sometimes only on the second page.</p>
 <h2 id="8-connect-your-training-app">8. Connect your training app</h2>
@@ -198,12 +218,13 @@
 <p>Obvious measuring errors (e.g. 199 bpm while sitting due to poor skin contact, or sudden spikes) are filtered out. If the heart rate still jumps a lot: moisten the electrodes, tighten the strap, check the battery.</p>
 <p>Important: many straps (e.g. <strong>Polar H9</strong>) allow only <strong>one</strong> Bluetooth connection. If the strap is already connected to a laptop, watch or the training app, DaumBridge gets no values – disconnect it there.</p>
 <h2 id="10-rider-profiles">10. Rider profiles</h2>
-<p>If several people ride, each gets their own profile with date of birth, weight, FTP, heart rate strap, heart rate zones and simulator strength.</p>
+<p>If several people ride with the same phone, each gets their own profile – no password, switching takes one tap. Every profile has <strong>its own rides</strong>, <strong>its own colour</strong>, <strong>its own iPhone</strong> for LocalSend, its own e-mail address, plus date of birth, weight, FTP, heart rate strap, heart rate zones and simulator strength.</p>
 <ul>
-<li><em>Einstellungen → Fahrer</em> (riders) → <strong>+ Neu</strong> creates a profile.</li>
+<li><em>Einstellungen → Fahrer</em> (riders) → <strong>+ Neu</strong> creates a profile, as does tapping the rider on the home screen → <strong>+ Neues Profil …</strong>. DaumBridge then asks which saved iPhone belongs to it and offers to move earlier rides that were only sent there.</li>
 <li>Tap a profile to select it; tap the active profile again → <strong>rename</strong> or <strong>delete</strong>.</li>
-<li><strong>Profil ›</strong> opens a page with name, date of birth, sex, weight and FTP.</li>
-<li>On the home screen the active rider is shown with the <strong>duration</strong>. Tap it to switch riders (when no ride is running).</li>
+<li><strong>Profil ›</strong> opens a page with name, <strong>colour</strong>, date of birth, sex, weight and FTP.</li>
+<li>On the home screen the active rider is shown with the <strong>duration</strong>. Tap it to switch riders (when no ride is running). Choose <strong>before you start</strong> – if you forgot, you can still do it in the summary under <strong>Gefahren von</strong> (ridden by).</li>
+<li>Deleting a profile does not delete any rides: they move to <strong>Ohne Profil</strong> (no profile) and can be assigned again.</li>
 </ul>
 <p>Values are set with <strong>scroll wheels</strong> – no keyboard needed:</p>
 <p align="center">
@@ -287,7 +308,7 @@
 <tbody>
 <tr>
 <td><strong>Fahrer</strong> (riders)</td>
-<td>select, create (+ Neu), rename, delete profiles; <em>Profil ›</em> (name, date of birth, sex, weight, FTP); <em>Pulszonen ›</em></td>
+<td>select, create (+ Neu), rename, delete profiles; <em>Profil ›</em> (name, colour, date of birth, sex, weight, FTP); <em>Pulszonen ›</em></td>
 </tr>
 <tr>
 <td><strong>Geräte</strong> (devices)</td>
@@ -303,7 +324,7 @@
 </tr>
 <tr>
 <td><strong>An das iPhone (LocalSend)</strong></td>
-<td>saved devices with a <em>send after the ride</em> switch (tap = rename, swipe left = remove), + add device, device name (how DaumBridge appears in LocalSend)</td>
+<td>saved devices with a <em>send after the ride</em> switch (tap = assign rider or rename, swipe left = remove), + add device, device name (how DaumBridge appears in LocalSend)</td>
 </tr>
 <tr>
 <td><strong>Per E-Mail</strong></td>

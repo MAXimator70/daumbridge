@@ -7,7 +7,7 @@
 <p align="center">📱 <b>Nur Handy + Bluetooth-Adapter</b> · 🔌 <b>kein Kabel</b> · 🧰 <b>kein Raspberry Pi, kein Basteln</b></p>
 
 <p align="center">
-<b>Aktuelle Version: 0.9.26 (Build 52)</b> – Vorabversion (Beta)<br>
+<b>Aktuelle Version: 0.9.27 (Build 53)</b> – Vorabversion (Beta)<br>
 Android 7 oder neuer · kostenlos · ohne Werbung · ohne Konto
 </p>
 
@@ -54,9 +54,10 @@ Der originale Daum-Adapter ist vergriffen? Ein handelsüblicher [Bluetooth-RS232
 - **Live-Diagramm** mit **Auto-Zoom**: Leistung, Kadenz (eigene Skala rechts) und Puls füllen je rund 80 % ihrer Fläche; zurückblättern per Wischen, Doppeltipp = live
 - **Querformat** – Handy quer drehen: links eine schmale Spalte mit Dauer, Leistung, Puls, Kadenz, Tempo und Strecke in großen, fetten Zahlen, rechts das große Diagramm mit Pulszonen als Farbbändern. Zoomen mit zwei Fingern (1–30 min). Puls-Kachel in der Farbe der aktuellen Zone, quadratische Knöpfe für **Auto-Pause** und **Zonen**
 - **Gespeicherte Trainings ansehen** – jedes Training im Querformat mit Durchschnitts- und Maximalwerten, Diagramm übers ganze Training und Zeit in Pulszonen
-- **Fahrerprofile** – Geburtsdatum, Gewicht, FTP, Pulsgurt und Pulszonen pro Person
+- **Fahrerprofile** ohne Passwort – eigene Trainings, Farbe und iPhone, dazu Geburtsdatum, Gewicht, FTP, Pulsgurt und Pulszonen pro Person
 - **Pulszonen** – mit Ruhepuls (Karvonen) oder % vom Maximalpuls, automatisch oder selbst eingestellt; Zonenfarben und Streifen **Zeit in Pulszonen** (anteilig auf die gefahrene Zeit)
 - **Uhr ab dem ersten Tritt, Auto-Pause** – Pausen zählen nicht mit
+- **Workout-Namen** – selbst vergeben, bei ERG-Workouts wiedererkannt und vorgeschlagen
 - **Trainings ans iPhone** per **LocalSend** übers WLAN (auch automatisch nach jedem Training), **per E-Mail** oder über **Teilen** (Telegram, Google Drive, Dropbox, Synology, MaxUp, Strava …) als **FIT-Datei**
 - **Zusammenfassung** nach dem Training (Dauer, Strecke, Leistung, Normalized Power, kJ, Puls, Zonen)
 - **Verbindet sich selbst neu**, wenn der Daum-Adapter oder der Pulsgurt kurz weg ist

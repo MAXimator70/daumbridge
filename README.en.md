@@ -7,7 +7,7 @@
 <p align="center">📱 <b>Just a phone + Bluetooth adapter</b> · 🔌 <b>no cables</b> · 🧰 <b>no Raspberry Pi, no tinkering</b></p>
 
 <p align="center">
-<b>Current version: 0.9.26 (Build 52)</b> – pre-release (beta)<br>
+<b>Current version: 0.9.27 (Build 53)</b> – pre-release (beta)<br>
 Android 7 or newer · free · no ads · no account
 </p>
 
@@ -54,9 +54,10 @@ The original Daum adapter is sold out? A standard [Bluetooth RS232 adapter](docs
 - **Live chart** with **auto-zoom**: power, cadence (own scale on the right) and heart rate each fill about 80 % of their area; swipe to scroll back, double-tap = live
 - **Landscape** – turn the phone sideways: on the left a narrow column with duration, power, heart rate, cadence, speed and distance in large bold numbers, on the right the large chart with heart-rate zones as coloured bands. Pinch to zoom (1–30 min). Heart-rate tile in the colour of the current zone, square buttons for **auto-pause** and **zones**
 - **View saved rides** – every ride in landscape with averages and maximums, chart of the whole ride and time in heart-rate zones
-- **Rider profiles** – date of birth, weight, FTP, heart rate strap and heart rate zones per person
+- **Rider profiles** without passwords – own rides, colour and iPhone, plus date of birth, weight, FTP, heart rate strap and heart rate zones per person
 - **Heart rate zones** – with resting heart rate (Karvonen) or % of max, automatic or set manually; zone colours and a **time in zones** bar (proportional to the time ridden)
 - **Clock starts with the first pedal stroke, auto-pause** – pauses don't count
+- **Workout names** – entered by you, recognised and suggested for ERG workouts
 - **Rides to your iPhone** via **LocalSend** over Wi-Fi (also automatically after every ride), **by e-mail** or via **share** (Telegram, Google Drive, Dropbox, Synology, MaxUp, Strava …) as a **FIT file**
 - **Summary** after each ride (duration, distance, power, Normalized Power, kJ, heart rate, zones)
 - **Reconnects automatically** if the Daum adapter or the heart rate strap drops out

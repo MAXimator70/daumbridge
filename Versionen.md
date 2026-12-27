@@ -1,5 +1,14 @@
 # Versionen
 
+## 0.9.27 (Build 53) - 27.12.2026
+- Workout-Namen: nach dem Training oder nachträglich vergeben; dasselbe ERG-Workout wird wiedererkannt und der Name vorgeschlagen, mit Vergleich zum früheren Training
+- Name und Zielwatt stehen in der FIT-Datei, der Name auch im Dateinamen beim Weitergeben
+- Trainings je Profil getrennt, Vergleiche nur mit eigenen Trainings; vorhandene Trainings werden übernommen und lassen sich anderen Profilen zuordnen
+- Jedes Profil hat eine Farbe: auf der Startseite, im Querformat, in der Trainingsliste und nach dem Stopp
+- LocalSend-Geräte und E-Mail-Adresse je Profil: automatisch gesendet wird nur an das Gerät des Fahrers
+- Nach dem Stopp lässt sich der Fahrer noch ändern („Gefahren von“); automatisches Senden wartet bis zu 60 s auf den Namen
+- Neues Profil direkt auf der Startseite anlegen
+
 ## 0.9.26 (Build 52) - 19.12.2026
 - Teilen-Menü: Die LocalSend-Einträge tragen jetzt den richtigen Gerätenamen (vorher hießen alle wie das erste Gerät) und senden sicher an das gewählte Gerät
 - Bis zu 8 Geräte erscheinen im Teilen-Menü

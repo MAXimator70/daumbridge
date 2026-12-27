@@ -112,6 +112,12 @@ Ja: Menü ☰ → *Trainings* → Training antippen → **Diagramm ansehen**. Da
 **Wird das Diagramm in der FIT-Datei mitgeschickt?**
 Die Daten ja – Leistung, Kadenz, Puls, Tempo und Strecke Sekunde für Sekunde. Das Bild selbst nicht: MaxUp, Strava, Garmin Connect & Co. zeichnen ihre Diagramme beim Import selbst. Die Pulszonen rechnet die Ziel-App nach ihren eigenen Einstellungen.
 
+**Wir fahren zu zweit mit demselben Handy. Kommen die Trainings durcheinander?**
+Nein, wenn jeder ein eigenes Profil hat. Trainings, iPhone für LocalSend, E-Mail-Adresse und Vergleiche sind je Profil getrennt, und die Profilfarbe zeigt, wer gerade fährt. War das falsche Profil aktiv, nach dem Stopp unter **Gefahren von** den richtigen Fahrer antippen.
+
+**Woher weiß DaumBridge, welches Workout ich gefahren bin?**
+Von der Trainings-App kommt der Name nicht. Du vergibst ihn einmal selbst; fährst du dasselbe ERG-Workout wieder, erkennt DaumBridge es an den Watt-Vorgaben und schlägt den Namen vor.
+
 **LocalSend findet mein iPhone nicht.**
 LocalSend muss am iPhone geöffnet sein, „Lokales Netzwerk“ muss erlaubt sein (iPhone-Einstellungen → LocalSend), und beide Geräte müssen im selben WLAN sein. Gast-WLANs und Router mit „Geräte voneinander abschirmen“ verhindern, dass sich die Geräte sehen.
 

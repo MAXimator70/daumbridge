@@ -1,6 +1,6 @@
 {
-  "version": "0.9.26",
-  "build": 52,
+  "version": "0.9.27",
+  "build": 53,
   "url": "https://raw.githubusercontent.com/MAXimator70/daumbridge/main/DaumBridge.apk",
-  "notes": "- Teilen-Menü: richtige Gerätenamen bei mehreren LocalSend-Geräten"
+  "notes": "- Workout-Namen mit Wiedererkennung\n- Trainings, Farbe und iPhone je Profil"
 }
