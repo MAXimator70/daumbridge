@@ -1,5 +1,9 @@
 # Versionen
 
+## 0.9.28 (Build 54) - 27.12.2026
+- Nach dem Benennen eines Trainings: alle unbenannten Trainings mit demselben Lastdiagramm werden gefunden und lassen sich gemeinsam benennen
+- Zurück aus dem Diagramm führt wieder in die Trainingsliste, an dieselbe Stelle (vorher: Startseite)
+
 ## 0.9.27 (Build 53) - 27.12.2026
 - Workout-Namen: nach dem Training oder nachträglich vergeben; dasselbe ERG-Workout wird wiedererkannt und der Name vorgeschlagen, mit Vergleich zum früheren Training
 - Name und Zielwatt stehen in der FIT-Datei, der Name auch im Dateinamen beim Weitergeben

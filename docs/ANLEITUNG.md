@@ -2,7 +2,7 @@
 
 🇬🇧 **[English version](en/GUIDE.md)** · [← Zurück zur Übersicht](../README.md)
 
-Stand: Version 0.9.27
+Stand: Version 0.9.28
 
 **Inhalt:** [1. Installieren](#1-installieren) · [2. Daum-Adapter koppeln](#2-daum-adapter-koppeln-einmalig) · [3. Die Startseite](#3-die-startseite) · [4. Training](#4-training) · [5. Querformat](#5-querformat) · [6. Gespeicherte Trainings](#6-gespeicherte-trainings) · [7. Trainings weitergeben](#7-trainings-weitergeben) · [8. Mit der Trainings-App verbinden](#8-mit-der-trainings-app-verbinden) · [9. Pulsgurt](#9-pulsgurt-optional) · [10. Fahrerprofile](#10-fahrerprofile) · [11. Pulszonen](#11-pulszonen-und-zonenfarben) · [12. Smart, ERG und SIM](#12-smart-erg-und-sim) · [13. Einstellungen im Überblick](#13-einstellungen-im-überblick)
 
@@ -104,7 +104,8 @@ Die Trainings-App verrät DaumBridge den Namen des Workouts nicht, deshalb vergi
 
 - Der Vorschlag zeigt die Leistungskurve, das frühere Datum und den Unterschied, z. B. „heute 10 % stärker“. Eine unterwegs geänderte Intensität stört nicht.
 - **Verglichen wird nur mit deinen eigenen Trainings.** Hat ein anderer Fahrer das Workout benannt, bekommst du den Namen auch vorgeschlagen, aber ohne Prozentwert.
-- Bei sehr ähnlichen Workouts (z. B. 5 × 3 und 6 × 3 Minuten) oder nach einem Abbruch kann der Vorschlag falsch sein. Übernommen wird er nur, wenn du ihn antippst.
+- **Gleich mehrere benennen:** Sobald du ein Training benannt hast, sucht DaumBridge alle noch unbenannten Trainings mit demselben Lastdiagramm, auch die der anderen Fahrer, und zeigt sie als Liste. Falsche Treffer abwählen, dann **Benennen**. Schon vergebene Namen bleiben unverändert.
+- Bei sehr ähnlichen Workouts (z. B. 5 × 3 und 6 × 3 Minuten) oder nach einem Abbruch kann der Vorschlag falsch sein. Übernommen wird ein Name nur, wenn du es bestätigst.
 - Im SIM-Modus, beim freien Fahren und mit *Smart AUS* gibt es keinen Vorschlag.
 
 Der Name steht auch in der FIT-Datei und im Dateinamen beim Weitergeben, z. B. `2026-12-19_Sweet-Spot-3x10.fit`, ab zwei Profilen mit Fahrer: `2026-12-19_Fahrer_Sweet-Spot-3x10.fit`. Bei ERG-Workouts enthält die Datei zusätzlich die Zielwatt je Sekunde (Entwicklerfeld `target_power`).
@@ -117,6 +118,7 @@ Das Training öffnet sich in der gewohnten **Querformat-Ansicht** – das Handy 
 - **Rechts:** Leistung, Kadenz und Puls über das **ganze Training**, mit Auto-Zoom und Pulszonen-Bändern. Oben steht ein Schild mit Datum und Uhrzeit.
 - **Unten:** Zeit in Pulszonen fürs ganze Training (Knopf **Zonen** blendet ihn aus).
 - Zwei Finger = zoomen, wischen = blättern, Doppeltipp = wieder das ganze Training.
+- **◀ Zurück** oder die Zurück-Geste führt wieder in die Trainingsliste, an dieselbe Stelle.
 - Die Pulszonen kommen vom Fahrer, der das Training gefahren ist. Das funktioniert auch mit älteren Trainings, weil alles direkt aus der gespeicherten FIT-Datei gelesen wird.
 
 ## 7. Trainings weitergeben

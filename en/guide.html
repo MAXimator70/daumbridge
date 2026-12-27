@@ -43,7 +43,7 @@
 <main>
 <article>
 <h1 id="daumbridge--user-guide">DaumBridge – User guide</h1>
-<p>Version 0.9.27. The app itself is in German; German labels are shown in <em>italics</em> or <strong>bold</strong> with a translation where helpful.</p>
+<p>Version 0.9.28. The app itself is in German; German labels are shown in <em>italics</em> or <strong>bold</strong> with a translation where helpful.</p>
 <p><strong>Contents:</strong> <a href="#1-install">1. Install</a> · <a href="#2-pair-the-daum-adapter-once">2. Pair the Daum adapter</a> · <a href="#3-home-screen">3. Home screen</a> · <a href="#4-riding">4. Riding</a> · <a href="#5-landscape">5. Landscape</a> · <a href="#6-saved-rides">6. Saved rides</a> · <a href="#7-sharing-rides">7. Sharing rides</a> · <a href="#8-connect-your-training-app">8. Connect your training app</a> · <a href="#9-heart-rate-strap-optional">9. Heart rate strap</a> · <a href="#10-rider-profiles">10. Rider profiles</a> · <a href="#11-heart-rate-zones-and-zone-colours">11. Heart rate zones</a> · <a href="#12-smart-erg-and-sim">12. Smart, ERG and SIM</a> · <a href="#13-settings-overview">13. Settings overview</a></p>
 <h2 id="1-install">1. Install</h2>
 <ol>
@@ -165,7 +165,8 @@
 <ul>
 <li>The suggestion shows the power curve, the earlier date and the difference, e.g. “heute 10 % stärker” (10 % stronger today). Changing the intensity during the ride doesn't matter.</li>
 <li><strong>Only your own rides are compared.</strong> If another rider named the workout, you still get the name suggested, but without a percentage.</li>
-<li>With very similar workouts (e.g. 5 × 3 and 6 × 3 minutes) or after stopping early the suggestion can be wrong. It is only used if you tap it.</li>
+<li><strong>Name several at once:</strong> as soon as you name a ride, DaumBridge looks for all unnamed rides with the same power chart, including other riders' rides, and lists them. Untick wrong matches, then tap <strong>Benennen</strong> (name). Names you already gave are not changed.</li>
+<li>With very similar workouts (e.g. 5 × 3 and 6 × 3 minutes) or after stopping early the suggestion can be wrong. A name is only used if you confirm it.</li>
 <li>There is no suggestion in SIM mode, when riding freely or with <em>Smart AUS</em> (off).</li>
 </ul>
 <p>The name is also stored in the FIT file and used in the file name when sharing, e.g. <code>2026-12-19_Sweet-Spot-3x10.fit</code>, with two or more profiles including the rider: <code>2026-12-19_Rider_Sweet-Spot-3x10.fit</code>. For ERG workouts the file also contains the target power per second (developer field <code>target_power</code>).</p>
@@ -176,6 +177,7 @@
 <li><strong>Right:</strong> power, cadence and heart rate over the <strong>whole ride</strong>, with auto-zoom and zone bands. A label at the top shows date and time.</li>
 <li><strong>Bottom:</strong> time in heart-rate zones for the whole ride (the <strong>Zonen</strong> button hides it).</li>
 <li>Two fingers = zoom, swipe = scroll, double-tap = whole ride again.</li>
+<li><strong>◀ Zurück</strong> or the back gesture returns to the ride list, at the same position.</li>
 <li>The zones are taken from the rider who did the ride. This also works for older rides because everything is read straight from the saved FIT file.</li>
 </ul>
 <h2 id="7-sharing-rides">7. Sharing rides</h2>

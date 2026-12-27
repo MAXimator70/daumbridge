@@ -1,6 +1,6 @@
 {
-  "version": "0.9.27",
-  "build": 53,
+  "version": "0.9.28",
+  "build": 54,
   "url": "https://raw.githubusercontent.com/MAXimator70/daumbridge/main/DaumBridge.apk",
-  "notes": "- Workout-Namen mit Wiedererkennung\n- Trainings, Farbe und iPhone je Profil"
+  "notes": "- Gleiche Workouts gemeinsam benennen\n- Zurück aus dem Diagramm führt zur Trainingsliste"
 }

@@ -2,7 +2,7 @@
 
 🇩🇪 **[Deutsche Version](../ANLEITUNG.md)** · [← Back to overview](../../README.en.md)
 
-Version 0.9.27. The app itself is in German; German labels are shown in *italics* or **bold** with a translation where helpful.
+Version 0.9.28. The app itself is in German; German labels are shown in *italics* or **bold** with a translation where helpful.
 
 **Contents:** [1. Install](#1-install) · [2. Pair the Daum adapter](#2-pair-the-daum-adapter-once) · [3. Home screen](#3-home-screen) · [4. Riding](#4-riding) · [5. Landscape](#5-landscape) · [6. Saved rides](#6-saved-rides) · [7. Sharing rides](#7-sharing-rides) · [8. Connect your training app](#8-connect-your-training-app) · [9. Heart rate strap](#9-heart-rate-strap-optional) · [10. Rider profiles](#10-rider-profiles) · [11. Heart rate zones](#11-heart-rate-zones-and-zone-colours) · [12. Smart, ERG and SIM](#12-smart-erg-and-sim) · [13. Settings overview](#13-settings-overview)
 
@@ -104,7 +104,8 @@ Training apps don't tell DaumBridge the workout's name, so you give it yourself.
 
 - The suggestion shows the power curve, the earlier date and the difference, e.g. “heute 10 % stärker” (10 % stronger today). Changing the intensity during the ride doesn't matter.
 - **Only your own rides are compared.** If another rider named the workout, you still get the name suggested, but without a percentage.
-- With very similar workouts (e.g. 5 × 3 and 6 × 3 minutes) or after stopping early the suggestion can be wrong. It is only used if you tap it.
+- **Name several at once:** as soon as you name a ride, DaumBridge looks for all unnamed rides with the same power chart, including other riders' rides, and lists them. Untick wrong matches, then tap **Benennen** (name). Names you already gave are not changed.
+- With very similar workouts (e.g. 5 × 3 and 6 × 3 minutes) or after stopping early the suggestion can be wrong. A name is only used if you confirm it.
 - There is no suggestion in SIM mode, when riding freely or with *Smart AUS* (off).
 
 The name is also stored in the FIT file and used in the file name when sharing, e.g. `2026-12-19_Sweet-Spot-3x10.fit`, with two or more profiles including the rider: `2026-12-19_Rider_Sweet-Spot-3x10.fit`. For ERG workouts the file also contains the target power per second (developer field `target_power`).
@@ -117,6 +118,7 @@ The ride opens in the familiar **landscape view** – the phone switches to land
 - **Right:** power, cadence and heart rate over the **whole ride**, with auto-zoom and zone bands. A label at the top shows date and time.
 - **Bottom:** time in heart-rate zones for the whole ride (the **Zonen** button hides it).
 - Two fingers = zoom, swipe = scroll, double-tap = whole ride again.
+- **◀ Zurück** or the back gesture returns to the ride list, at the same position.
 - The zones are taken from the rider who did the ride. This also works for older rides because everything is read straight from the saved FIT file.
 
 ## 7. Sharing rides

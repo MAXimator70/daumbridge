@@ -116,7 +116,7 @@ Die Daten ja – Leistung, Kadenz, Puls, Tempo und Strecke Sekunde für Sekunde.
 Nein, wenn jeder ein eigenes Profil hat. Trainings, iPhone für LocalSend, E-Mail-Adresse und Vergleiche sind je Profil getrennt, und die Profilfarbe zeigt, wer gerade fährt. War das falsche Profil aktiv, nach dem Stopp unter **Gefahren von** den richtigen Fahrer antippen.
 
 **Woher weiß DaumBridge, welches Workout ich gefahren bin?**
-Von der Trainings-App kommt der Name nicht. Du vergibst ihn einmal selbst; fährst du dasselbe ERG-Workout wieder, erkennt DaumBridge es an den Watt-Vorgaben und schlägt den Namen vor.
+Von der Trainings-App kommt der Name nicht. Du vergibst ihn einmal selbst; fährst du dasselbe ERG-Workout wieder, erkennt DaumBridge es an den Watt-Vorgaben und schlägt den Namen vor. Ältere unbenannte Trainings mit demselben Lastdiagramm bietet es dir direkt nach dem Benennen an.
 
 **LocalSend findet mein iPhone nicht.**
 LocalSend muss am iPhone geöffnet sein, „Lokales Netzwerk“ muss erlaubt sein (iPhone-Einstellungen → LocalSend), und beide Geräte müssen im selben WLAN sein. Gast-WLANs und Router mit „Geräte voneinander abschirmen“ verhindern, dass sich die Geräte sehen.
