@@ -43,7 +43,7 @@
 <main>
 <article>
 <h1 id="daumbridge--user-guide">DaumBridge – User guide</h1>
-<p>Version 0.9.28. The app itself is in German; German labels are shown in <em>italics</em> or <strong>bold</strong> with a translation where helpful.</p>
+<p>Version 0.9.29. The app itself is in German; German labels are shown in <em>italics</em> or <strong>bold</strong> with a translation where helpful.</p>
 <p><strong>Contents:</strong> <a href="#1-install">1. Install</a> · <a href="#2-pair-the-daum-adapter-once">2. Pair the Daum adapter</a> · <a href="#3-home-screen">3. Home screen</a> · <a href="#4-riding">4. Riding</a> · <a href="#5-landscape">5. Landscape</a> · <a href="#6-saved-rides">6. Saved rides</a> · <a href="#7-sharing-rides">7. Sharing rides</a> · <a href="#8-connect-your-training-app">8. Connect your training app</a> · <a href="#9-heart-rate-strap-optional">9. Heart rate strap</a> · <a href="#10-rider-profiles">10. Rider profiles</a> · <a href="#11-heart-rate-zones-and-zone-colours">11. Heart rate zones</a> · <a href="#12-smart-erg-and-sim">12. Smart, ERG and SIM</a> · <a href="#13-settings-overview">13. Settings overview</a></p>
 <h2 id="1-install">1. Install</h2>
 <ol>
@@ -90,7 +90,7 @@
 <li><strong>Auto-pause:</strong> the <strong>⏸ Auto-Pause</strong> pill in the duration card turns it on (green) or off (grey). When on, the clock stops if you don't pedal for more than 5 seconds – the pill shows yellow <strong>PAUSE</strong> and the time turns yellow. Pauses don't count towards duration, averages, zone time or the FIT file.</li>
 <li>Done? Tap <strong>Stopp</strong> – the <strong>summary</strong> appears (duration, distance, speed, power, normalized power, work in kJ, heart rate, time in zones).</li>
 <li>In the summary: <strong>Training teilen (FIT) …</strong> (share), one <strong>An … senden (LocalSend)</strong> button per saved device, <strong>An neues Gerät senden …</strong> (send to a new device) and – if set up – <strong>Per E-Mail</strong>. The summary stays open while sharing.</li>
-<li><strong>Name des Workouts</strong> (workout name): at the top of the summary, type a name, tap a recent one or accept the suggestion with <strong>Übernehmen</strong> – see <a href="#workout-names">Workout names</a>. The name is optional.</li>
+<li><strong>Name des Workouts</strong> (workout name): at the top of the summary, type a name, tap a recent one or accept the suggestion with <strong>Übernehmen</strong>. A clearly recognised workout is already named – see <a href="#workout-names">Workout names</a>. The name is optional.</li>
 <li><strong>Gefahren von</strong> (ridden by, with two or more profiles): if the wrong profile was active, tap the right rider here. The ride and the receiving iPhone change with it.</li>
 <li><strong>Automatic sending</strong> waits up to 60 seconds for the name. The file is sent as soon as you save the name, tap <strong>Jetzt senden</strong> (send now) or <strong>Fertig</strong> (done), or leave the app.</li>
 </ol>
@@ -161,13 +161,16 @@
 </table>
 <p><strong>Aufräumen</strong> (clean up, red, below the list) deletes several rides of the rider shown at once: older than 3 months, older than 1 year, all already shared, or all – always asking first and warning if unshared rides are included.</p>
 <h3 id="workout-names">Workout names</h3>
-<p>Training apps don't tell DaumBridge the workout's name, so you give it yourself. When you ride an <strong>ERG workout</strong> again, DaumBridge recognises it by the shape of its power targets and suggests the name:</p>
+<p>Training apps don't tell DaumBridge the workout's name, so you give it yourself. When you ride an <strong>ERG workout</strong> again, DaumBridge recognises it by the shape of its power targets:</p>
 <ul>
+<li><strong>Clear match:</strong> the name is entered right after the ride, before automatic sending. The summary then shows <strong>Automatisch erkannt</strong> (recognised automatically) with the buttons <strong>Ändern</strong> (change) and <strong>Entfernen</strong> (remove), and the ride list says “automatisch erkannt”. If you remove the name, DaumBridge doesn't enter it again for that ride.</li>
+<li><strong>No clear match:</strong> after stopping early, or if two differently named workouts fit similarly well, you only get a suggestion to accept with <strong>Übernehmen</strong>.</li>
+<li><strong>Older rides without a name:</strong> the ride list shows “Wahrscheinlich: … · Übernehmen” (probably: … · accept) below them. One tap enters the name.</li>
 <li>The suggestion shows the power curve, the earlier date and the difference, e.g. “heute 10 % stärker” (10 % stronger today). Changing the intensity during the ride doesn't matter.</li>
 <li><strong>Only your own rides are compared.</strong> If another rider named the workout, you still get the name suggested, but without a percentage.</li>
 <li><strong>Name several at once:</strong> as soon as you name a ride, DaumBridge looks for all unnamed rides with the same power chart, including other riders' rides, and lists them. Untick wrong matches, then tap <strong>Benennen</strong> (name). Names you already gave are not changed.</li>
-<li>With very similar workouts (e.g. 5 × 3 and 6 × 3 minutes) or after stopping early the suggestion can be wrong. A name is only used if you confirm it.</li>
-<li>There is no suggestion in SIM mode, when riding freely or with <em>Smart AUS</em> (off).</li>
+<li>With very similar workouts (e.g. 5 × 3 and 6 × 3 minutes) a name can be wrong, especially if you have named only one of them so far. You can change or remove it at any time.</li>
+<li>Workouts are not recognised in SIM mode, when riding freely or with <em>Smart AUS</em> (off).</li>
 </ul>
 <p>The name is also stored in the FIT file and used in the file name when sharing, e.g. <code>2026-12-19_Sweet-Spot-3x10.fit</code>, with two or more profiles including the rider: <code>2026-12-19_Rider_Sweet-Spot-3x10.fit</code>. For ERG workouts the file also contains the target power per second (developer field <code>target_power</code>).</p>
 <h3 id="view-chart">View chart</h3>

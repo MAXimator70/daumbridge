@@ -43,7 +43,7 @@
 <main>
 <article>
 <h1 id="daumbridge--anleitung">DaumBridge – Anleitung</h1>
-<p>Stand: Version 0.9.28</p>
+<p>Stand: Version 0.9.29</p>
 <p><strong>Inhalt:</strong> <a href="#1-installieren">1. Installieren</a> · <a href="#2-daum-adapter-koppeln-einmalig">2. Daum-Adapter koppeln</a> · <a href="#3-die-startseite">3. Die Startseite</a> · <a href="#4-training">4. Training</a> · <a href="#5-querformat">5. Querformat</a> · <a href="#6-gespeicherte-trainings">6. Gespeicherte Trainings</a> · <a href="#7-trainings-weitergeben">7. Trainings weitergeben</a> · <a href="#8-mit-der-trainings-app-verbinden">8. Mit der Trainings-App verbinden</a> · <a href="#9-pulsgurt-optional">9. Pulsgurt</a> · <a href="#10-fahrerprofile">10. Fahrerprofile</a> · <a href="#11-pulszonen-und-zonenfarben">11. Pulszonen</a> · <a href="#12-smart-erg-und-sim">12. Smart, ERG und SIM</a> · <a href="#13-einstellungen-im-überblick">13. Einstellungen im Überblick</a></p>
 <h2 id="1-installieren">1. Installieren</h2>
 <ol>
@@ -90,7 +90,7 @@
 <li><strong>Auto-Pause:</strong> Das Schild <strong>⏸ Auto-Pause</strong> in der Dauer-Karte schaltet sie ein (grün) oder aus (grau). Eingeschaltet hält die Uhr an, wenn du länger als 5 Sekunden nicht trittst – das Schild zeigt dann gelb <strong>PAUSE</strong>, die Zeit wird gelb. Pausen zählen nicht in Dauer, Durchschnitte, Zonenzeit und FIT-Datei.</li>
 <li>Fertig? <strong>Stopp</strong> tippen – danach erscheint die <strong>Zusammenfassung</strong> (Dauer, Strecke, Leistung, Normalized Power, Arbeit in kJ, Puls, Zeit in Pulszonen).</li>
 <li>In der Zusammenfassung: <strong>Training teilen (FIT) …</strong>, je gespeichertem Gerät ein Knopf <strong>An … senden (LocalSend)</strong>, dazu <strong>An neues Gerät senden …</strong> und – wenn eingestellt – <strong>Per E-Mail</strong>. Die Zusammenfassung bleibt beim Teilen offen.</li>
-<li><strong>Name des Workouts:</strong> oben in der Zusammenfassung eintippen, einen zuletzt benutzten antippen oder den Vorschlag <strong>Übernehmen</strong> – siehe <a href="#workout-namen">Workout-Namen</a>. Der Name ist freiwillig.</li>
+<li><strong>Name des Workouts:</strong> oben in der Zusammenfassung eintippen, einen zuletzt benutzten antippen oder den Vorschlag <strong>Übernehmen</strong>. Ein eindeutig erkanntes Workout ist schon benannt – siehe <a href="#workout-namen">Workout-Namen</a>. Der Name ist freiwillig.</li>
 <li><strong>Gefahren von</strong> (ab zwei Profilen): War das falsche Profil aktiv, hier den richtigen Fahrer antippen. Training und Empfänger-iPhone wechseln mit.</li>
 <li><strong>Automatisches Senden</strong> wartet bis zu 60 Sekunden auf den Namen. Gesendet wird, sobald du den Namen speicherst, <strong>Jetzt senden</strong> oder <strong>Fertig</strong> tippst oder die App verlässt.</li>
 </ol>
@@ -161,13 +161,16 @@
 </table>
 <p><strong>Aufräumen</strong> (rot, unter der Liste) löscht mehrere Trainings des angezeigten Fahrers auf einmal: älter als 3 Monate, älter als 1 Jahr, alle bereits geteilten oder alle – immer mit Rückfrage und Hinweis, wenn noch nicht geteilte dabei sind.</p>
 <h3 id="workout-namen">Workout-Namen</h3>
-<p>Die Trainings-App verrät DaumBridge den Namen des Workouts nicht, deshalb vergibst du ihn selbst. Fährst du ein <strong>ERG-Workout</strong> noch einmal, erkennt DaumBridge es an der Form der Watt-Vorgaben wieder und schlägt den Namen vor:</p>
+<p>Die Trainings-App verrät DaumBridge den Namen des Workouts nicht, deshalb vergibst du ihn selbst. Fährst du ein <strong>ERG-Workout</strong> noch einmal, erkennt DaumBridge es an der Form der Watt-Vorgaben wieder:</p>
 <ul>
+<li><strong>Eindeutig erkannt:</strong> Der Name wird gleich nach dem Training eingetragen, noch vor dem automatischen Senden. In der Zusammenfassung steht dann <strong>Automatisch erkannt</strong> mit den Knöpfen <strong>Ändern</strong> und <strong>Entfernen</strong>, in der Trainingsliste „automatisch erkannt“. Einen entfernten Namen trägt DaumBridge bei diesem Training nicht wieder ein.</li>
+<li><strong>Nicht eindeutig:</strong> Nach einem Abbruch oder wenn zwei verschieden benannte Workouts ähnlich gut passen, bekommst du nur einen Vorschlag zum <strong>Übernehmen</strong>.</li>
+<li><strong>Ältere Trainings ohne Namen:</strong> In der Trainingsliste steht darunter „Wahrscheinlich: … · Übernehmen“. Ein Tipp darauf trägt den Namen ein.</li>
 <li>Der Vorschlag zeigt die Leistungskurve, das frühere Datum und den Unterschied, z. B. „heute 10 % stärker“. Eine unterwegs geänderte Intensität stört nicht.</li>
 <li><strong>Verglichen wird nur mit deinen eigenen Trainings.</strong> Hat ein anderer Fahrer das Workout benannt, bekommst du den Namen auch vorgeschlagen, aber ohne Prozentwert.</li>
 <li><strong>Gleich mehrere benennen:</strong> Sobald du ein Training benannt hast, sucht DaumBridge alle noch unbenannten Trainings mit demselben Lastdiagramm, auch die der anderen Fahrer, und zeigt sie als Liste. Falsche Treffer abwählen, dann <strong>Benennen</strong>. Schon vergebene Namen bleiben unverändert.</li>
-<li>Bei sehr ähnlichen Workouts (z. B. 5 × 3 und 6 × 3 Minuten) oder nach einem Abbruch kann der Vorschlag falsch sein. Übernommen wird ein Name nur, wenn du es bestätigst.</li>
-<li>Im SIM-Modus, beim freien Fahren und mit <em>Smart AUS</em> gibt es keinen Vorschlag.</li>
+<li>Bei sehr ähnlichen Workouts (z. B. 5 × 3 und 6 × 3 Minuten) kann ein Name falsch sein, vor allem, wenn du erst eines davon benannt hast. Er lässt sich jederzeit ändern oder entfernen.</li>
+<li>Im SIM-Modus, beim freien Fahren und mit <em>Smart AUS</em> werden Workouts nicht erkannt.</li>
 </ul>
 <p>Der Name steht auch in der FIT-Datei und im Dateinamen beim Weitergeben, z. B. <code>2026-12-19_Sweet-Spot-3x10.fit</code>, ab zwei Profilen mit Fahrer: <code>2026-12-19_Fahrer_Sweet-Spot-3x10.fit</code>. Bei ERG-Workouts enthält die Datei zusätzlich die Zielwatt je Sekunde (Entwicklerfeld <code>target_power</code>).</p>
 <h3 id="diagramm-ansehen">Diagramm ansehen</h3>

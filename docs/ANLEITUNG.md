@@ -2,7 +2,7 @@
 
 🇬🇧 **[English version](en/GUIDE.md)** · [← Zurück zur Übersicht](../README.md)
 
-Stand: Version 0.9.28
+Stand: Version 0.9.29
 
 **Inhalt:** [1. Installieren](#1-installieren) · [2. Daum-Adapter koppeln](#2-daum-adapter-koppeln-einmalig) · [3. Die Startseite](#3-die-startseite) · [4. Training](#4-training) · [5. Querformat](#5-querformat) · [6. Gespeicherte Trainings](#6-gespeicherte-trainings) · [7. Trainings weitergeben](#7-trainings-weitergeben) · [8. Mit der Trainings-App verbinden](#8-mit-der-trainings-app-verbinden) · [9. Pulsgurt](#9-pulsgurt-optional) · [10. Fahrerprofile](#10-fahrerprofile) · [11. Pulszonen](#11-pulszonen-und-zonenfarben) · [12. Smart, ERG und SIM](#12-smart-erg-und-sim) · [13. Einstellungen im Überblick](#13-einstellungen-im-überblick)
 
@@ -52,7 +52,7 @@ Kein originaler Daum-Adapter? Ein handelsüblicher Bluetooth-RS232-Adapter geht 
 5. **Auto-Pause:** Das Schild **⏸ Auto-Pause** in der Dauer-Karte schaltet sie ein (grün) oder aus (grau). Eingeschaltet hält die Uhr an, wenn du länger als 5 Sekunden nicht trittst – das Schild zeigt dann gelb **PAUSE**, die Zeit wird gelb. Pausen zählen nicht in Dauer, Durchschnitte, Zonenzeit und FIT-Datei.
 6. Fertig? **Stopp** tippen – danach erscheint die **Zusammenfassung** (Dauer, Strecke, Leistung, Normalized Power, Arbeit in kJ, Puls, Zeit in Pulszonen).
 7. In der Zusammenfassung: **Training teilen (FIT) …**, je gespeichertem Gerät ein Knopf **An … senden (LocalSend)**, dazu **An neues Gerät senden …** und – wenn eingestellt – **Per E-Mail**. Die Zusammenfassung bleibt beim Teilen offen.
-8. **Name des Workouts:** oben in der Zusammenfassung eintippen, einen zuletzt benutzten antippen oder den Vorschlag **Übernehmen** – siehe [Workout-Namen](#workout-namen). Der Name ist freiwillig.
+8. **Name des Workouts:** oben in der Zusammenfassung eintippen, einen zuletzt benutzten antippen oder den Vorschlag **Übernehmen**. Ein eindeutig erkanntes Workout ist schon benannt – siehe [Workout-Namen](#workout-namen). Der Name ist freiwillig.
 9. **Gefahren von** (ab zwei Profilen): War das falsche Profil aktiv, hier den richtigen Fahrer antippen. Training und Empfänger-iPhone wechseln mit.
 10. **Automatisches Senden** wartet bis zu 60 Sekunden auf den Namen. Gesendet wird, sobald du den Namen speicherst, **Jetzt senden** oder **Fertig** tippst oder die App verlässt.
 
@@ -100,13 +100,16 @@ Jedes Training ab 30 Sekunden bleibt auf dem Handy gespeichert – bis du es lö
 
 ### Workout-Namen
 
-Die Trainings-App verrät DaumBridge den Namen des Workouts nicht, deshalb vergibst du ihn selbst. Fährst du ein **ERG-Workout** noch einmal, erkennt DaumBridge es an der Form der Watt-Vorgaben wieder und schlägt den Namen vor:
+Die Trainings-App verrät DaumBridge den Namen des Workouts nicht, deshalb vergibst du ihn selbst. Fährst du ein **ERG-Workout** noch einmal, erkennt DaumBridge es an der Form der Watt-Vorgaben wieder:
 
+- **Eindeutig erkannt:** Der Name wird gleich nach dem Training eingetragen, noch vor dem automatischen Senden. In der Zusammenfassung steht dann **Automatisch erkannt** mit den Knöpfen **Ändern** und **Entfernen**, in der Trainingsliste „automatisch erkannt“. Einen entfernten Namen trägt DaumBridge bei diesem Training nicht wieder ein.
+- **Nicht eindeutig:** Nach einem Abbruch oder wenn zwei verschieden benannte Workouts ähnlich gut passen, bekommst du nur einen Vorschlag zum **Übernehmen**.
+- **Ältere Trainings ohne Namen:** In der Trainingsliste steht darunter „Wahrscheinlich: … · Übernehmen“. Ein Tipp darauf trägt den Namen ein.
 - Der Vorschlag zeigt die Leistungskurve, das frühere Datum und den Unterschied, z. B. „heute 10 % stärker“. Eine unterwegs geänderte Intensität stört nicht.
 - **Verglichen wird nur mit deinen eigenen Trainings.** Hat ein anderer Fahrer das Workout benannt, bekommst du den Namen auch vorgeschlagen, aber ohne Prozentwert.
 - **Gleich mehrere benennen:** Sobald du ein Training benannt hast, sucht DaumBridge alle noch unbenannten Trainings mit demselben Lastdiagramm, auch die der anderen Fahrer, und zeigt sie als Liste. Falsche Treffer abwählen, dann **Benennen**. Schon vergebene Namen bleiben unverändert.
-- Bei sehr ähnlichen Workouts (z. B. 5 × 3 und 6 × 3 Minuten) oder nach einem Abbruch kann der Vorschlag falsch sein. Übernommen wird ein Name nur, wenn du es bestätigst.
-- Im SIM-Modus, beim freien Fahren und mit *Smart AUS* gibt es keinen Vorschlag.
+- Bei sehr ähnlichen Workouts (z. B. 5 × 3 und 6 × 3 Minuten) kann ein Name falsch sein, vor allem, wenn du erst eines davon benannt hast. Er lässt sich jederzeit ändern oder entfernen.
+- Im SIM-Modus, beim freien Fahren und mit *Smart AUS* werden Workouts nicht erkannt.
 
 Der Name steht auch in der FIT-Datei und im Dateinamen beim Weitergeben, z. B. `2026-12-19_Sweet-Spot-3x10.fit`, ab zwei Profilen mit Fahrer: `2026-12-19_Fahrer_Sweet-Spot-3x10.fit`. Bei ERG-Workouts enthält die Datei zusätzlich die Zielwatt je Sekunde (Entwicklerfeld `target_power`).
 

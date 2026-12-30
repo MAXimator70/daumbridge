@@ -1,5 +1,9 @@
 # Versionen
 
+## 0.9.29 (Build 55) - 30.12.2026
+- Eindeutig erkannte ERG-Workouts bekommen ihren Namen automatisch, noch vor dem Senden. In der Zusammenfassung lässt er sich ändern oder entfernen
+- Trainingsliste: Unbenannte Trainings zeigen den wahrscheinlichen Namen, ein Tipp übernimmt ihn
+
 ## 0.9.28 (Build 54) - 27.12.2026
 - Nach dem Benennen eines Trainings: alle unbenannten Trainings mit demselben Lastdiagramm werden gefunden und lassen sich gemeinsam benennen
 - Zurück aus dem Diagramm führt wieder in die Trainingsliste, an dieselbe Stelle (vorher: Startseite)

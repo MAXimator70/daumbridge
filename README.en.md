@@ -7,7 +7,7 @@
 <p align="center">📱 <b>Just a phone + Bluetooth adapter</b> · 🔌 <b>no cables</b> · 🧰 <b>no Raspberry Pi, no tinkering</b></p>
 
 <p align="center">
-<b>Current version: 0.9.28 (Build 54)</b> – pre-release (beta)<br>
+<b>Current version: 0.9.29 (Build 55)</b> – pre-release (beta)<br>
 Android 7 or newer · free · no ads · no account
 </p>
 
@@ -57,7 +57,7 @@ The original Daum adapter is sold out? A standard [Bluetooth RS232 adapter](docs
 - **Rider profiles** without passwords – own rides, colour and iPhone, plus date of birth, weight, FTP, heart rate strap and heart rate zones per person
 - **Heart rate zones** – with resting heart rate (Karvonen) or % of max, automatic or set manually; zone colours and a **time in zones** bar (proportional to the time ridden)
 - **Clock starts with the first pedal stroke, auto-pause** – pauses don't count
-- **Workout names** – entered by you, recognised and suggested for ERG workouts
+- **Workout names** – entered by you, entered automatically when an ERG workout is recognised
 - **Rides to your iPhone** via **LocalSend** over Wi-Fi (also automatically after every ride), **by e-mail** or via **share** (Telegram, Google Drive, Dropbox, Synology, MaxUp, Strava …) as a **FIT file**
 - **Summary** after each ride (duration, distance, power, Normalized Power, kJ, heart rate, zones)
 - **Reconnects automatically** if the Daum adapter or the heart rate strap drops out

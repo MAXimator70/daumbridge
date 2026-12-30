@@ -116,7 +116,7 @@ The data is – power, cadence, heart rate, speed and distance second by second.
 No, if each of you has a profile. Rides, iPhone for LocalSend, e-mail address and comparisons are kept separate per profile, and the profile colour shows who is riding. If the wrong profile was active, tap the right rider under **Gefahren von** (ridden by) after stopping.
 
 **How does DaumBridge know which workout I rode?**
-The training app doesn't send the name. You enter it once; when you ride the same ERG workout again, DaumBridge recognises it by its power targets and suggests the name. Older unnamed rides with the same power chart are offered right after you name one.
+The training app doesn't send the name. You enter it once; when you ride the same ERG workout again, DaumBridge recognises it by its power targets. If the match is clear, the name is entered right after the ride, otherwise you get a suggestion. Older unnamed rides with the same power chart are offered right after you name one.
 
 **LocalSend can't find my iPhone.**
 LocalSend has to be open on the iPhone, “Local Network” must be allowed (iPhone Settings → LocalSend), and both devices must be on the same Wi-Fi. Guest networks and routers that isolate devices from each other stop them from seeing each other.

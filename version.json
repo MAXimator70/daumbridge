@@ -1,6 +1,6 @@
 {
-  "version": "0.9.28",
-  "build": 54,
+  "version": "0.9.29",
+  "build": 55,
   "url": "https://raw.githubusercontent.com/MAXimator70/daumbridge/main/DaumBridge.apk",
-  "notes": "- Gleiche Workouts gemeinsam benennen\n- Zurück aus dem Diagramm führt zur Trainingsliste"
+  "notes": "- Bekannte Workouts werden automatisch benannt\n- Trainingsliste: wahrscheinlichen Namen mit einem Tipp übernehmen"
 }

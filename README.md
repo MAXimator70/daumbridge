@@ -7,7 +7,7 @@
 <p align="center">📱 <b>Nur Handy + Bluetooth-Adapter</b> · 🔌 <b>kein Kabel</b> · 🧰 <b>kein Raspberry Pi, kein Basteln</b></p>
 
 <p align="center">
-<b>Aktuelle Version: 0.9.28 (Build 54)</b> – Vorabversion (Beta)<br>
+<b>Aktuelle Version: 0.9.29 (Build 55)</b> – Vorabversion (Beta)<br>
 Android 7 oder neuer · kostenlos · ohne Werbung · ohne Konto
 </p>
 
@@ -57,7 +57,7 @@ Der originale Daum-Adapter ist vergriffen? Ein handelsüblicher [Bluetooth-RS232
 - **Fahrerprofile** ohne Passwort – eigene Trainings, Farbe und iPhone, dazu Geburtsdatum, Gewicht, FTP, Pulsgurt und Pulszonen pro Person
 - **Pulszonen** – mit Ruhepuls (Karvonen) oder % vom Maximalpuls, automatisch oder selbst eingestellt; Zonenfarben und Streifen **Zeit in Pulszonen** (anteilig auf die gefahrene Zeit)
 - **Uhr ab dem ersten Tritt, Auto-Pause** – Pausen zählen nicht mit
-- **Workout-Namen** – selbst vergeben, bei ERG-Workouts wiedererkannt und vorgeschlagen
+- **Workout-Namen** – selbst vergeben, bei erkannten ERG-Workouts automatisch eingetragen
 - **Trainings ans iPhone** per **LocalSend** übers WLAN (auch automatisch nach jedem Training), **per E-Mail** oder über **Teilen** (Telegram, Google Drive, Dropbox, Synology, MaxUp, Strava …) als **FIT-Datei**
 - **Zusammenfassung** nach dem Training (Dauer, Strecke, Leistung, Normalized Power, kJ, Puls, Zonen)
 - **Verbindet sich selbst neu**, wenn der Daum-Adapter oder der Pulsgurt kurz weg ist
